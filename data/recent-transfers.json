@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-29T08:35:00.388Z",
+  "scannedAt": "2026-11-29T17:39:39.412Z",
   "count": 132,
   "packages": [
     {
@@ -346,7 +346,7 @@
     },
     {
       "name": "regexpu-core",
-      "version": "6.5.4",
+      "version": "6.5.5",
       "ecosystem": "npm",
       "score": 25,
       "level": "MODERATE",
@@ -669,15 +669,6 @@
       "currentOwner": "microsoft1es"
     },
     {
-      "name": "resedit",
-      "version": "3.1.1",
-      "ecosystem": "npm",
-      "score": 22,
-      "level": "MODERATE",
-      "previousOwner": "jet2jet",
-      "currentOwner": "GitHub Actions"
-    },
-    {
       "name": "css-has-pseudo",
       "version": "8.0.2",
       "ecosystem": "npm",
@@ -685,6 +676,15 @@
       "level": "MODERATE",
       "previousOwner": "jonathantneal",
       "currentOwner": "romainmenke"
+    },
+    {
+      "name": "resedit",
+      "version": "3.1.1",
+      "ecosystem": "npm",
+      "score": 22,
+      "level": "MODERATE",
+      "previousOwner": "jet2jet",
+      "currentOwner": "GitHub Actions"
     },
     {
       "name": "css-blank-pseudo",
@@ -930,6 +930,15 @@
       "currentOwner": "GitHub Actions"
     },
     {
+      "name": "@oxfmt/binding-linux-x64-musl",
+      "version": "0.80.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
       "name": "@astrojs/compiler-binding",
       "version": "0.5.3",
       "ecosystem": "npm",
@@ -946,15 +955,6 @@
       "level": "LOW",
       "previousOwner": "typescript-deploys",
       "currentOwner": "microsoft1es"
-    },
-    {
-      "name": "@oxfmt/binding-linux-x64-musl",
-      "version": "0.80.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
     },
     {
       "name": "@oxc-transform/binding-linux-x64-gnu",
@@ -1011,8 +1011,8 @@
       "currentOwner": "microsoft1es"
     },
     {
-      "name": "@oxc-parser/binding-darwin-arm64",
-      "version": "0.160.0",
+      "name": "@oxfmt/binding-linux-arm64-gnu",
+      "version": "0.80.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1020,8 +1020,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@oxfmt/binding-linux-arm64-gnu",
-      "version": "0.80.0",
+      "name": "@oxc-parser/binding-darwin-arm64",
+      "version": "0.160.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1038,7 +1038,7 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@oxc-parser/binding-win32-x64-msvc",
+      "name": "@oxc-parser/binding-darwin-x64",
       "version": "0.160.0",
       "ecosystem": "npm",
       "score": 20,
@@ -1047,7 +1047,7 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@oxc-parser/binding-darwin-x64",
+      "name": "@oxc-parser/binding-win32-x64-msvc",
       "version": "0.160.0",
       "ecosystem": "npm",
       "score": 20,
@@ -1119,15 +1119,6 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@fortawesome/react-fontawesome",
-      "version": "3.5.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "supercodepoet",
-      "currentOwner": "lordofbacon"
-    },
-    {
       "name": "@oxc-minify/binding-linux-x64-gnu",
       "version": "0.160.0",
       "ecosystem": "npm",
@@ -1137,6 +1128,15 @@
       "currentOwner": "GitHub Actions"
     },
     {
+      "name": "@fortawesome/react-fontawesome",
+      "version": "3.5.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "supercodepoet",
+      "currentOwner": "lordofbacon"
+    },
+    {
       "name": "@typescript/typescript-darwin-arm64",
       "version": "7.0.2",
       "ecosystem": "npm",
@@ -1144,15 +1144,6 @@
       "level": "LOW",
       "previousOwner": "typescript-deploys",
       "currentOwner": "microsoft1es"
-    },
-    {
-      "name": "oxc-minify",
-      "version": "0.160.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
     },
     {
       "name": "@oxc-parser/binding-win32-ia32-msvc",
@@ -1165,6 +1156,15 @@
     },
     {
       "name": "@oxc-parser/binding-linux-ppc64-gnu",
+      "version": "0.160.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "oxc-minify",
       "version": "0.160.0",
       "ecosystem": "npm",
       "score": 20,
