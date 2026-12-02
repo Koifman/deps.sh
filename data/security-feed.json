@@ -1,143 +1,144 @@
 {
-  "fetchedAt": "2026-12-01T10:35:08.080Z",
+  "fetchedAt": "2026-12-02T08:40:34.374Z",
   "entries": [
     {
-      "title": "RUSTSEC-2026-0624: Vulnerability in sevenz-rust2",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0624.html",
-      "date": "2026-12-01T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "[cross-spawn] cross-spawn: Command injection on Windows when spawning batch files",
-      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
-      "date": "2026-12-01T02:58:49.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[cross-spawn] cross-spawn: Command injection on Windows when spawning batch files",
-      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
-      "date": "2026-12-01T02:58:49.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[engine.io] Socket.IO: Engine.IO DoS via unhandled upgrade error",
-      "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
-      "date": "2026-12-01T02:56:44.000Z",
+      "title": "[tar] node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
+      "date": "2026-12-02T01:45:21.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[react-router] React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
-      "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
-      "date": "2026-12-01T02:39:04.000Z",
+      "title": "[tar] node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+      "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
+      "date": "2026-12-02T01:38:50.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[react-router] React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
-      "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
-      "date": "2026-12-01T02:39:04.000Z",
+      "title": "[tar] node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+      "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
+      "date": "2026-12-02T01:38:10.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[react-router] React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
-      "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
-      "date": "2026-12-01T02:36:20.000Z",
+      "title": "[tar] node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling",
+      "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p",
+      "date": "2026-12-02T01:33:15.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[tar] node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+      "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
+      "date": "2026-12-02T01:26:18.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[react-router] React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
-      "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
-      "date": "2026-12-01T02:36:20.000Z",
+      "title": "[tar] node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+      "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
+      "date": "2026-12-02T01:25:08.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[react-router] React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
-      "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
-      "date": "2026-12-01T02:31:26.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[react-router] React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
-      "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
-      "date": "2026-12-01T02:31:26.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[glob] Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
-      "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
-      "date": "2026-12-01T01:39:40.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[vite-plus] Vite+: Shell Command Injection via an Unvalidated Registry Version String",
-      "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h",
-      "date": "2026-12-01T01:35:47.000Z",
+      "title": "[tar] node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
+      "date": "2026-12-02T01:23:11.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[vite-plus] Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
-      "url": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx",
-      "date": "2026-12-01T01:31:45.000Z",
+      "title": "[tar] node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+      "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
+      "date": "2026-12-02T01:15:57.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[@pinepaper.studio/mcp-server] PinePaper MCP: Server-side request forgery in URL fetching",
-      "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
-      "date": "2026-12-01T01:14:39.000Z",
+      "title": "[tar] node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+      "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
+      "date": "2026-12-02T01:14:33.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+      "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
+      "date": "2026-12-02T01:10:57.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+      "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73",
+      "date": "2026-12-02T01:09:39.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+      "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg",
+      "date": "2026-12-02T01:09:08.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+      "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5",
+      "date": "2026-12-02T01:02:00.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar: Nested symlink target can escape node-tar extraction root",
+      "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r",
+      "date": "2026-12-02T00:58:20.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+      "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6",
+      "date": "2026-12-02T00:57:45.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+      "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339",
+      "date": "2026-12-02T00:54:09.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+      "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83",
+      "date": "2026-12-02T00:50:22.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[bootstrap] Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
+      "url": "https://github.com/advisories/GHSA-pj28-6c95-2682",
+      "date": "2026-12-02T00:48:19.000Z",
       "ecosystem": "npm",
       "severity": "MODERATE"
     },
     {
-      "title": "[@zereight/mcp-gitlab] @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
-      "url": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc",
-      "date": "2026-12-01T00:53:26.000Z",
+      "title": "[bootstrap] Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
+      "url": "https://github.com/advisories/GHSA-hhp5-vh47-5858",
+      "date": "2026-12-02T00:30:39.000Z",
       "ecosystem": "npm",
       "severity": "MODERATE"
     },
     {
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
-      "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
-      "date": "2026-12-01T00:49:37.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
-      "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
-      "date": "2026-12-01T00:49:37.000Z",
+      "title": "[fast-xml-parser] fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
+      "url": "https://github.com/advisories/GHSA-7cfw-w2rf-f3jc",
+      "date": "2026-12-01T23:35:25.000Z",
       "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
-      "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
-      "date": "2026-12-01T00:47:37.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
-      "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
-      "date": "2026-12-01T00:47:37.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[codebase-memory-mcp] codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
-      "url": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23",
-      "date": "2026-12-01T00:41:55.000Z",
-      "ecosystem": "pypi",
       "severity": "MODERATE"
     }
   ]
