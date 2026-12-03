@@ -1,145 +1,144 @@
 {
-  "fetchedAt": "2026-12-02T08:40:34.374Z",
+  "fetchedAt": "2026-12-03T11:12:16.191Z",
   "entries": [
     {
-      "title": "[tar] node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-      "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
-      "date": "2026-12-02T01:45:21.000Z",
+      "title": "RUSTSEC-2026-0628: Vulnerability in calamine",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0628.html",
+      "date": "2026-12-03T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "[websocket-driver] websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+      "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353",
+      "date": "2026-12-03T02:45:04.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[tar] node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
-      "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
-      "date": "2026-12-02T01:38:50.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
-      "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
-      "date": "2026-12-02T01:38:10.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling",
-      "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p",
-      "date": "2026-12-02T01:33:15.000Z",
-      "ecosystem": "npm",
+      "title": "[lxml-html-clean] lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
+      "url": "https://github.com/advisories/GHSA-5gvf-7wqf-r4cv",
+      "date": "2026-12-03T02:41:51.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[tar] node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
-      "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
-      "date": "2026-12-02T01:26:18.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
-      "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
-      "date": "2026-12-02T01:25:08.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
-      "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
-      "date": "2026-12-02T01:23:11.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
-      "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
-      "date": "2026-12-02T01:15:57.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
-      "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
-      "date": "2026-12-02T01:14:33.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-      "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
-      "date": "2026-12-02T01:10:57.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
-      "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73",
-      "date": "2026-12-02T01:09:39.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
-      "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg",
-      "date": "2026-12-02T01:09:08.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-      "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5",
-      "date": "2026-12-02T01:02:00.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: Nested symlink target can escape node-tar extraction root",
-      "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r",
-      "date": "2026-12-02T00:58:20.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
-      "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6",
-      "date": "2026-12-02T00:57:45.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
-      "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339",
-      "date": "2026-12-02T00:54:09.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[tar] node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
-      "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83",
-      "date": "2026-12-02T00:50:22.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[bootstrap] Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
-      "url": "https://github.com/advisories/GHSA-pj28-6c95-2682",
-      "date": "2026-12-02T00:48:19.000Z",
-      "ecosystem": "npm",
+      "title": "[lxml-html-clean] lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
+      "url": "https://github.com/advisories/GHSA-vfhw-gfwp-vxfj",
+      "date": "2026-12-03T02:40:21.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[bootstrap] Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
-      "url": "https://github.com/advisories/GHSA-hhp5-vh47-5858",
-      "date": "2026-12-02T00:30:39.000Z",
-      "ecosystem": "npm",
+      "title": "[fickling] Fickling safety checks can miss dangerous standard-library imports",
+      "url": "https://github.com/advisories/GHSA-m6fh-58r7-x697",
+      "date": "2026-12-03T02:37:50.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[fickling] Duplicate Advisory: Fickling safety checks can miss dangerous standard-library imports",
+      "url": "https://github.com/advisories/GHSA-v8cr-9jrc-fwf9",
+      "date": "2026-12-03T02:37:42.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[termux-sync] termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
+      "url": "https://github.com/advisories/GHSA-x9x8-xcv7-5x5g",
+      "date": "2026-12-03T02:36:06.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[fast-xml-parser] fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
-      "url": "https://github.com/advisories/GHSA-7cfw-w2rf-f3jc",
-      "date": "2026-12-01T23:35:25.000Z",
-      "ecosystem": "npm",
+      "title": "[kicad-mcp-pro] KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant and output_name arguments",
+      "url": "https://github.com/advisories/GHSA-wfmg-598x-58c5",
+      "date": "2026-12-03T02:28:49.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
+    },
+    {
+      "title": "[@theia/request] Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+      "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
+      "date": "2026-12-03T01:14:24.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[@theia/core] Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+      "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
+      "date": "2026-12-03T01:14:24.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[@theia/terminal] Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+      "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
+      "date": "2026-12-03T01:04:00.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[@theia/core] Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+      "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
+      "date": "2026-12-03T01:04:00.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[fickling] Fickling MLAllowlist analysis can miss non-allowlisted imports",
+      "url": "https://github.com/advisories/GHSA-cffv-grgg-g429",
+      "date": "2026-12-03T00:34:33.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[mongoose] Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
+      "url": "https://github.com/advisories/GHSA-rxm2-55pg-68q6",
+      "date": "2026-12-03T00:29:57.000Z",
+      "ecosystem": "npm",
+      "severity": "LOW"
+    },
+    {
+      "title": "[autogen] AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+      "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7",
+      "date": "2026-12-02T23:55:13.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[ag2] AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+      "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7",
+      "date": "2026-12-02T23:55:13.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[fickling] Duplicate Advisory: Fickling MLAllowlist analysis can miss non-allowlisted imports",
+      "url": "https://github.com/advisories/GHSA-mgx3-9w7v-8674",
+      "date": "2026-12-02T22:43:27.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[@waline/client] Waline: UserList stored XSS via unescaped commenter fields",
+      "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99",
+      "date": "2026-12-02T22:34:41.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[@convex-dev/auth] Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
+      "url": "https://github.com/advisories/GHSA-c3rg-jwq9-3233",
+      "date": "2026-12-02T21:14:20.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[bbot] BBOT workflow downloads can write outside of the configured output directory",
+      "url": "https://github.com/advisories/GHSA-h359-45mw-f872",
+      "date": "2026-12-02T21:11:21.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
     }
   ]
 }
