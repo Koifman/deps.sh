@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-03T11:15:30.096Z",
+  "scannedAt": "2026-12-04T07:45:36.107Z",
   "count": 130,
   "packages": [
     {
@@ -543,8 +543,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@inquirer/checkbox",
-      "version": "5.3.1",
+      "name": "@inquirer/editor",
+      "version": "5.5.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -552,8 +552,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@inquirer/editor",
-      "version": "5.5.0",
+      "name": "@inquirer/checkbox",
+      "version": "5.3.1",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -588,15 +588,6 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@inquirer/select",
-      "version": "5.3.1",
-      "ecosystem": "npm",
-      "score": 22,
-      "level": "MODERATE",
-      "previousOwner": "sboudrias",
-      "currentOwner": "GitHub Actions"
-    },
-    {
       "name": "@inquirer/rawlist",
       "version": "5.4.1",
       "ecosystem": "npm",
@@ -608,6 +599,15 @@
     {
       "name": "@inquirer/number",
       "version": "4.3.1",
+      "ecosystem": "npm",
+      "score": 22,
+      "level": "MODERATE",
+      "previousOwner": "sboudrias",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@inquirer/select",
+      "version": "5.3.1",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -723,12 +723,12 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@appium/schema",
-      "version": "2.0.0",
+      "name": "@oxc-parser/binding-wasm32-wasi",
+      "version": "0.161.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
-      "previousOwner": "jlipps",
+      "previousOwner": "boshen",
       "currentOwner": "GitHub Actions"
     },
     {
@@ -741,12 +741,12 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@oxc-parser/binding-wasm32-wasi",
-      "version": "0.161.0",
+      "name": "@appium/schema",
+      "version": "2.0.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
-      "previousOwner": "boshen",
+      "previousOwner": "jlipps",
       "currentOwner": "GitHub Actions"
     },
     {
@@ -966,8 +966,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@oxlint/binding-linux-arm64-gnu",
-      "version": "1.96.0",
+      "name": "oxc-transform",
+      "version": "0.161.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -975,8 +975,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "oxc-transform",
-      "version": "0.161.0",
+      "name": "@oxlint/binding-linux-arm64-gnu",
+      "version": "1.96.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1128,8 +1128,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@oxc-minify/binding-linux-x64-gnu",
-      "version": "0.161.0",
+      "name": "oxc-transform-react",
+      "version": "0.158.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1137,8 +1137,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "oxc-transform-react",
-      "version": "0.158.0",
+      "name": "@oxc-minify/binding-linux-x64-gnu",
+      "version": "0.161.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",

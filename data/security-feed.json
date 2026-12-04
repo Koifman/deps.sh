@@ -1,9 +1,134 @@
 {
-  "fetchedAt": "2026-12-03T11:12:16.191Z",
+  "fetchedAt": "2026-12-04T07:42:09.612Z",
   "entries": [
+    {
+      "title": "[cross-spawn] cross-spawn: Argument injection on Windows via backslashes before a double quote",
+      "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+      "date": "2026-12-04T00:14:11.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[cross-spawn] cross-spawn: Argument injection on Windows via backslashes before a double quote",
+      "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+      "date": "2026-12-04T00:14:11.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
+      "date": "2026-12-04T00:05:05.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
+      "date": "2026-12-04T00:05:05.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
+      "date": "2026-12-04T00:05:05.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
+      "date": "2026-12-04T00:05:05.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[mongoose] Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+      "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
+      "date": "2026-12-04T00:02:39.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[mongoose] Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+      "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
+      "date": "2026-12-04T00:02:39.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[dompurify] DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+      "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
+      "date": "2026-12-03T23:56:53.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[openssl-encrypt] openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+      "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx",
+      "date": "2026-12-03T22:59:53.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[openssl-encrypt] Duplicate Advisory: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+      "url": "https://github.com/advisories/GHSA-q9f6-q6m5-f5h2",
+      "date": "2026-12-03T22:54:47.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[hermes-agent] Hermes Agent shell.exec bypasses the pre-execution security scanner",
+      "url": "https://github.com/advisories/GHSA-5p65-6hm5-c89p",
+      "date": "2026-12-03T22:54:16.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[openssl_encrypt] openssl-encrypt sequential XOR cancels the last key-derivation stage",
+      "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
+      "date": "2026-12-03T22:52:58.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[openssl-encrypt] Duplicate Advisory: openssl-encrypt sequential XOR cancels the last key-derivation stage",
+      "url": "https://github.com/advisories/GHSA-pj8r-rv9w-cfg8",
+      "date": "2026-12-03T20:13:41.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[dompurify] DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+      "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
+      "date": "2026-12-03T18:07:56.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[dompurify] Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+      "url": "https://github.com/advisories/GHSA-94h2-9755-qfgp",
+      "date": "2026-12-03T18:07:32.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[agenta] Agenta: SQL injection in tracing full-text content filter",
+      "url": "https://github.com/advisories/GHSA-96p7-33vc-xgf2",
+      "date": "2026-12-03T17:59:38.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
     {
       "title": "RUSTSEC-2026-0628: Vulnerability in calamine",
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0628.html",
+      "date": "2026-12-03T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0619: Unsoundness in hipstr",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0619.html",
       "date": "2026-12-03T12:00:00+00:00",
       "ecosystem": "cargo"
     },
@@ -13,132 +138,6 @@
       "date": "2026-12-03T02:45:04.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
-    },
-    {
-      "title": "[lxml-html-clean] lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
-      "url": "https://github.com/advisories/GHSA-5gvf-7wqf-r4cv",
-      "date": "2026-12-03T02:41:51.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[lxml-html-clean] lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
-      "url": "https://github.com/advisories/GHSA-vfhw-gfwp-vxfj",
-      "date": "2026-12-03T02:40:21.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[fickling] Fickling safety checks can miss dangerous standard-library imports",
-      "url": "https://github.com/advisories/GHSA-m6fh-58r7-x697",
-      "date": "2026-12-03T02:37:50.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[fickling] Duplicate Advisory: Fickling safety checks can miss dangerous standard-library imports",
-      "url": "https://github.com/advisories/GHSA-v8cr-9jrc-fwf9",
-      "date": "2026-12-03T02:37:42.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[termux-sync] termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
-      "url": "https://github.com/advisories/GHSA-x9x8-xcv7-5x5g",
-      "date": "2026-12-03T02:36:06.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[kicad-mcp-pro] KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant and output_name arguments",
-      "url": "https://github.com/advisories/GHSA-wfmg-598x-58c5",
-      "date": "2026-12-03T02:28:49.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[@theia/request] Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
-      "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
-      "date": "2026-12-03T01:14:24.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[@theia/core] Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
-      "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
-      "date": "2026-12-03T01:14:24.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[@theia/terminal] Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
-      "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
-      "date": "2026-12-03T01:04:00.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[@theia/core] Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
-      "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
-      "date": "2026-12-03T01:04:00.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[fickling] Fickling MLAllowlist analysis can miss non-allowlisted imports",
-      "url": "https://github.com/advisories/GHSA-cffv-grgg-g429",
-      "date": "2026-12-03T00:34:33.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[mongoose] Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
-      "url": "https://github.com/advisories/GHSA-rxm2-55pg-68q6",
-      "date": "2026-12-03T00:29:57.000Z",
-      "ecosystem": "npm",
-      "severity": "LOW"
-    },
-    {
-      "title": "[autogen] AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
-      "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7",
-      "date": "2026-12-02T23:55:13.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
-    },
-    {
-      "title": "[ag2] AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
-      "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7",
-      "date": "2026-12-02T23:55:13.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
-    },
-    {
-      "title": "[fickling] Duplicate Advisory: Fickling MLAllowlist analysis can miss non-allowlisted imports",
-      "url": "https://github.com/advisories/GHSA-mgx3-9w7v-8674",
-      "date": "2026-12-02T22:43:27.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[@waline/client] Waline: UserList stored XSS via unescaped commenter fields",
-      "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99",
-      "date": "2026-12-02T22:34:41.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[@convex-dev/auth] Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
-      "url": "https://github.com/advisories/GHSA-c3rg-jwq9-3233",
-      "date": "2026-12-02T21:14:20.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[bbot] BBOT workflow downloads can write outside of the configured output directory",
-      "url": "https://github.com/advisories/GHSA-h359-45mw-f872",
-      "date": "2026-12-02T21:11:21.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
     }
   ]
 }
