@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-04T16:51:52.884Z",
-  "count": 132,
+  "scannedAt": "2026-12-04T23:47:09.103Z",
+  "count": 134,
   "packages": [
     {
       "name": "canvg",
@@ -31,7 +31,7 @@
     },
     {
       "name": "pdfmake",
-      "version": "0.3.15",
+      "version": "0.3.16",
       "ecosystem": "npm",
       "score": 52,
       "level": "HIGH",
@@ -706,12 +706,12 @@
     },
     {
       "name": "inversify",
-      "version": "8.3.0",
+      "version": "8.3.1",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
       "previousOwner": "remojansen",
-      "currentOwner": "notaphplover"
+      "currentOwner": "GitHub Actions"
     },
     {
       "name": "@appium/types",
@@ -765,6 +765,15 @@
       "score": 22,
       "level": "MODERATE",
       "previousOwner": "andrii.bodnar",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@inversifyjs/core",
+      "version": "15.1.1",
+      "ecosystem": "npm",
+      "score": 22,
+      "level": "MODERATE",
+      "previousOwner": "notaphplover",
       "currentOwner": "GitHub Actions"
     },
     {
@@ -1066,7 +1075,7 @@
     },
     {
       "name": "gradle-to-js",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1110,12 +1119,12 @@
       "currentOwner": "microsoft1es"
     },
     {
-      "name": "@lottiefiles/dotlottie-web",
-      "version": "0.83.2",
+      "name": "@inversifyjs/reflect-metadata-utils",
+      "version": "1.5.2",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
-      "previousOwner": "jawish",
+      "previousOwner": "notaphplover",
       "currentOwner": "GitHub Actions"
     },
     {
@@ -1126,6 +1135,15 @@
       "level": "LOW",
       "previousOwner": "supercodepoet",
       "currentOwner": "lordofbacon"
+    },
+    {
+      "name": "@lottiefiles/dotlottie-web",
+      "version": "0.83.2",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "jawish",
+      "currentOwner": "GitHub Actions"
     },
     {
       "name": "@oxc-minify/binding-linux-x64-gnu",
@@ -1182,8 +1200,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@oxc-transform-react/binding-linux-x64-gnu",
-      "version": "0.158.0",
+      "name": "oxc-minify",
+      "version": "0.161.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",

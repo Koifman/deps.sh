@@ -1,143 +1,125 @@
 {
-  "fetchedAt": "2026-12-04T16:48:59.162Z",
+  "fetchedAt": "2026-12-04T23:44:21.777Z",
   "entries": [
     {
-      "title": "[cross-spawn] cross-spawn: Argument injection on Windows via backslashes before a double quote",
-      "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
-      "date": "2026-12-04T00:14:11.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[cross-spawn] cross-spawn: Argument injection on Windows via backslashes before a double quote",
-      "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
-      "date": "2026-12-04T00:14:11.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
-      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
-      "date": "2026-12-04T00:05:05.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
-      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
-      "date": "2026-12-04T00:05:05.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
-      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
-      "date": "2026-12-04T00:05:05.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
-      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
-      "date": "2026-12-04T00:05:05.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[mongoose] Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
-      "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
-      "date": "2026-12-04T00:02:39.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[mongoose] Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
-      "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
-      "date": "2026-12-04T00:02:39.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[dompurify] DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
-      "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
-      "date": "2026-12-03T23:56:53.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[openssl-encrypt] openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
-      "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx",
-      "date": "2026-12-03T22:59:53.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
-    },
-    {
-      "title": "[openssl-encrypt] Duplicate Advisory: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
-      "url": "https://github.com/advisories/GHSA-q9f6-q6m5-f5h2",
-      "date": "2026-12-03T22:54:47.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[hermes-agent] Hermes Agent shell.exec bypasses the pre-execution security scanner",
-      "url": "https://github.com/advisories/GHSA-5p65-6hm5-c89p",
-      "date": "2026-12-03T22:54:16.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
-    },
-    {
-      "title": "[openssl_encrypt] openssl-encrypt sequential XOR cancels the last key-derivation stage",
-      "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
-      "date": "2026-12-03T22:52:58.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[openssl-encrypt] Duplicate Advisory: openssl-encrypt sequential XOR cancels the last key-derivation stage",
-      "url": "https://github.com/advisories/GHSA-pj8r-rv9w-cfg8",
-      "date": "2026-12-03T20:13:41.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[dompurify] DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
-      "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
-      "date": "2026-12-03T18:07:56.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[dompurify] Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
-      "url": "https://github.com/advisories/GHSA-94h2-9755-qfgp",
-      "date": "2026-12-03T18:07:32.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[agenta] Agenta: SQL injection in tracing full-text content filter",
-      "url": "https://github.com/advisories/GHSA-96p7-33vc-xgf2",
-      "date": "2026-12-03T17:59:38.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "RUSTSEC-2026-0628: Vulnerability in calamine",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0628.html",
-      "date": "2026-12-03T12:00:00+00:00",
+      "title": "RUSTSEC-2026-0629: Vulnerability in wasmtime-wasi-http",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0629.html",
+      "date": "2026-12-05T12:00:00+00:00",
       "ecosystem": "cargo"
     },
     {
-      "title": "RUSTSEC-2026-0619: Unsoundness in hipstr",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0619.html",
-      "date": "2026-12-03T12:00:00+00:00",
+      "title": "RUSTSEC-2026-0630: Vulnerability in wasmtime-wasi-http",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0630.html",
+      "date": "2026-12-05T12:00:00+00:00",
       "ecosystem": "cargo"
     },
     {
-      "title": "[websocket-driver] websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
-      "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353",
-      "date": "2026-12-03T02:45:04.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
+      "title": "RUSTSEC-2026-0632: Vulnerability in wasmtime-wasi-http",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0632.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0631: Vulnerability in wasmtime-wasi-http",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0631.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0647: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0647.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0642: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0642.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0640: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0640.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0636: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0636.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0646: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0646.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0641: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0641.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0639: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0639.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0633: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0633.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0643: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0643.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0644: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0644.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0648: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0648.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0645: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0645.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0635: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0635.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0634: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0634.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0637: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0637.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0638: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0638.html",
+      "date": "2026-12-05T12:00:00+00:00",
+      "ecosystem": "cargo"
     }
   ]
 }
