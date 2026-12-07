@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-07T07:42:29.002Z",
-  "count": 134,
+  "scannedAt": "2026-12-07T21:42:48.825Z",
+  "count": 135,
   "packages": [
     {
       "name": "canvg",
@@ -147,6 +147,15 @@
       "currentOwner": "housseindjirdeh"
     },
     {
+      "name": "cloudevents",
+      "version": "10.0.0",
+      "ecosystem": "npm",
+      "score": 35,
+      "level": "MODERATE",
+      "previousOwner": "tjanczuk",
+      "currentOwner": "lholmquist"
+    },
+    {
       "name": "mark.js",
       "version": "8.11.1",
       "ecosystem": "npm",
@@ -165,13 +174,13 @@
       "currentOwner": "hzoo"
     },
     {
-      "name": "cloudevents",
-      "version": "10.0.0",
+      "name": "@appium/support",
+      "version": "8.0.2",
       "ecosystem": "npm",
       "score": 35,
       "level": "MODERATE",
-      "previousOwner": "tjanczuk",
-      "currentOwner": "lholmquist"
+      "previousOwner": "jlipps",
+      "currentOwner": "GitHub Actions"
     },
     {
       "name": "@azure/monitor-opentelemetry-exporter",
@@ -181,15 +190,6 @@
       "level": "MODERATE",
       "previousOwner": "azure-sdk",
       "currentOwner": "microsoft1es"
-    },
-    {
-      "name": "@appium/support",
-      "version": "8.0.2",
-      "ecosystem": "npm",
-      "score": 35,
-      "level": "MODERATE",
-      "previousOwner": "jlipps",
-      "currentOwner": "GitHub Actions"
     },
     {
       "name": "embla-carousel-react",
@@ -229,7 +229,7 @@
     },
     {
       "name": "oxlint",
-      "version": "1.96.0",
+      "version": "1.97.0",
       "ecosystem": "npm",
       "score": 30,
       "level": "MODERATE",
@@ -337,7 +337,7 @@
     },
     {
       "name": "@typescript-eslint/typescript-estree",
-      "version": "8.74.0",
+      "version": "8.75.0",
       "ecosystem": "npm",
       "score": 25,
       "level": "MODERATE",
@@ -408,15 +408,6 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@typescript/native-preview",
-      "version": "7.0.0-dev.20260707.2",
-      "ecosystem": "npm",
-      "score": 25,
-      "level": "MODERATE",
-      "previousOwner": "typescript-deploys",
-      "currentOwner": "microsoft1es"
-    },
-    {
       "name": "tesseract.js-core",
       "version": "6.1.2",
       "ecosystem": "npm",
@@ -424,6 +415,15 @@
       "level": "MODERATE",
       "previousOwner": "antimatter15",
       "currentOwner": "balearica"
+    },
+    {
+      "name": "@typescript/native-preview",
+      "version": "7.0.0-dev.20260707.2",
+      "ecosystem": "npm",
+      "score": 25,
+      "level": "MODERATE",
+      "previousOwner": "typescript-deploys",
+      "currentOwner": "microsoft1es"
     },
     {
       "name": "@assistant-ui/react",
@@ -445,7 +445,7 @@
     },
     {
       "name": "@trivago/prettier-plugin-sort-imports",
-      "version": "6.0.3",
+      "version": "6.1.0",
       "ecosystem": "npm",
       "score": 25,
       "level": "MODERATE",
@@ -463,7 +463,7 @@
     },
     {
       "name": "@typescript-eslint/parser",
-      "version": "8.74.0",
+      "version": "8.75.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -472,7 +472,7 @@
     },
     {
       "name": "typescript-eslint",
-      "version": "8.74.0",
+      "version": "8.75.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -481,7 +481,7 @@
     },
     {
       "name": "oxc-parser",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -498,21 +498,12 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@supabase/realtime-js",
-      "version": "2.120.0",
+      "name": "style-to-js",
+      "version": "2.0.2",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
-      "previousOwner": "kiwicopple",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@supabase/supabase-js",
-      "version": "2.120.0",
-      "ecosystem": "npm",
-      "score": 22,
-      "level": "MODERATE",
-      "previousOwner": "kiwicopple",
+      "previousOwner": "remarkablemark",
       "currentOwner": "GitHub Actions"
     },
     {
@@ -525,17 +516,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "style-to-js",
-      "version": "2.0.2",
-      "ecosystem": "npm",
-      "score": 22,
-      "level": "MODERATE",
-      "previousOwner": "remarkablemark",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@inquirer/external-editor",
-      "version": "4.0.0",
+      "name": "@inquirer/editor",
+      "version": "6.0.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -543,8 +525,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@inquirer/editor",
-      "version": "6.0.0",
+      "name": "@inquirer/external-editor",
+      "version": "4.0.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -570,25 +552,7 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@inquirer/checkbox",
-      "version": "6.0.0",
-      "ecosystem": "npm",
-      "score": 22,
-      "level": "MODERATE",
-      "previousOwner": "sboudrias",
-      "currentOwner": "GitHub Actions"
-    },
-    {
       "name": "@inquirer/expand",
-      "version": "6.0.0",
-      "ecosystem": "npm",
-      "score": 22,
-      "level": "MODERATE",
-      "previousOwner": "sboudrias",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@inquirer/password",
       "version": "6.0.0",
       "ecosystem": "npm",
       "score": 22,
@@ -624,6 +588,42 @@
       "currentOwner": "GitHub Actions"
     },
     {
+      "name": "@inquirer/checkbox",
+      "version": "6.0.0",
+      "ecosystem": "npm",
+      "score": 22,
+      "level": "MODERATE",
+      "previousOwner": "sboudrias",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@supabase/realtime-js",
+      "version": "2.120.0",
+      "ecosystem": "npm",
+      "score": 22,
+      "level": "MODERATE",
+      "previousOwner": "kiwicopple",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@supabase/supabase-js",
+      "version": "2.120.0",
+      "ecosystem": "npm",
+      "score": 22,
+      "level": "MODERATE",
+      "previousOwner": "kiwicopple",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@inquirer/password",
+      "version": "6.0.0",
+      "ecosystem": "npm",
+      "score": 22,
+      "level": "MODERATE",
+      "previousOwner": "sboudrias",
+      "currentOwner": "GitHub Actions"
+    },
+    {
       "name": "@azure/abort-controller",
       "version": "2.2.0",
       "ecosystem": "npm",
@@ -634,11 +634,20 @@
     },
     {
       "name": "oxfmt",
-      "version": "0.81.0",
+      "version": "0.82.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
       "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "openid-client",
+      "version": "6.9.1",
+      "ecosystem": "npm",
+      "score": 22,
+      "level": "MODERATE",
+      "previousOwner": "panva",
       "currentOwner": "GitHub Actions"
     },
     {
@@ -649,15 +658,6 @@
       "level": "MODERATE",
       "previousOwner": "azure-sdk",
       "currentOwner": "microsoft1es"
-    },
-    {
-      "name": "openid-client",
-      "version": "6.9.1",
-      "ecosystem": "npm",
-      "score": 22,
-      "level": "MODERATE",
-      "previousOwner": "panva",
-      "currentOwner": "GitHub Actions"
     },
     {
       "name": "@azure/core-lro",
@@ -724,7 +724,7 @@
     },
     {
       "name": "@oxc-parser/binding-wasm32-wasi",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -759,12 +759,12 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@inversifyjs/core",
-      "version": "15.1.1",
+      "name": "@appium/schema",
+      "version": "2.0.0",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
-      "previousOwner": "notaphplover",
+      "previousOwner": "jlipps",
       "currentOwner": "GitHub Actions"
     },
     {
@@ -787,7 +787,7 @@
     },
     {
       "name": "@oxc-parser/binding-linux-x64-gnu",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -822,15 +822,6 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "regenerate",
-      "version": "1.5.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "mathias",
-      "currentOwner": "GitHub Actions"
-    },
-    {
       "name": "@typescript/typescript-linux-x64",
       "version": "7.0.2",
       "ecosystem": "npm",
@@ -840,8 +831,17 @@
       "currentOwner": "microsoft1es"
     },
     {
+      "name": "regenerate",
+      "version": "1.5.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "mathias",
+      "currentOwner": "GitHub Actions"
+    },
+    {
       "name": "@oxlint/binding-linux-x64-gnu",
-      "version": "1.96.0",
+      "version": "1.97.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -850,7 +850,7 @@
     },
     {
       "name": "@oxc-parser/binding-linux-x64-musl",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -877,7 +877,7 @@
     },
     {
       "name": "@oxfmt/binding-linux-x64-gnu",
-      "version": "0.81.0",
+      "version": "0.82.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -886,7 +886,7 @@
     },
     {
       "name": "@oxlint/binding-linux-x64-musl",
-      "version": "1.96.0",
+      "version": "1.97.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -895,7 +895,7 @@
     },
     {
       "name": "@oxc-parser/binding-linux-arm64-gnu",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -931,11 +931,56 @@
     },
     {
       "name": "@astrojs/compiler-binding",
-      "version": "0.5.3",
+      "version": "0.6.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
       "previousOwner": "matthewp",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@oxfmt/binding-linux-x64-musl",
+      "version": "0.82.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "oxc-transform",
+      "version": "0.162.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@astrojs/compiler-binding-linux-x64-gnu",
+      "version": "0.6.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "matthewp",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@oxlint/binding-linux-arm64-gnu",
+      "version": "1.97.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@oxc-transform/binding-linux-x64-gnu",
+      "version": "0.162.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
       "currentOwner": "GitHub Actions"
     },
     {
@@ -948,53 +993,8 @@
       "currentOwner": "microsoft1es"
     },
     {
-      "name": "@oxfmt/binding-linux-x64-musl",
-      "version": "0.81.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "oxc-transform",
-      "version": "0.161.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@oxlint/binding-linux-arm64-gnu",
-      "version": "1.96.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@oxc-transform/binding-linux-x64-gnu",
-      "version": "0.161.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@astrojs/compiler-binding-linux-x64-gnu",
-      "version": "0.5.3",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "matthewp",
-      "currentOwner": "GitHub Actions"
-    },
-    {
       "name": "@oxc-parser/binding-linux-arm64-musl",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1012,16 +1012,7 @@
     },
     {
       "name": "@oxc-parser/binding-darwin-arm64",
-      "version": "0.161.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@oxfmt/binding-linux-arm64-gnu",
-      "version": "0.81.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1030,7 +1021,7 @@
     },
     {
       "name": "@astrojs/compiler-binding-linux-x64-musl",
-      "version": "0.5.3",
+      "version": "0.6.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1039,16 +1030,7 @@
     },
     {
       "name": "@oxc-parser/binding-win32-x64-msvc",
-      "version": "0.161.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@oxc-parser/binding-darwin-x64",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1057,7 +1039,25 @@
     },
     {
       "name": "@oxlint/binding-linux-arm64-musl",
-      "version": "1.96.0",
+      "version": "1.97.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@oxfmt/binding-linux-arm64-gnu",
+      "version": "0.82.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@oxc-parser/binding-darwin-x64",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1066,7 +1066,7 @@
     },
     {
       "name": "@oxc-transform/binding-linux-x64-musl",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1083,15 +1083,6 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "cron-schedule",
-      "version": "8.0.1",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "p4sca1",
-      "currentOwner": "GitHub Actions"
-    },
-    {
       "name": "@typescript/typescript-darwin-arm64",
       "version": "7.0.2",
       "ecosystem": "npm",
@@ -1101,8 +1092,17 @@
       "currentOwner": "microsoft1es"
     },
     {
+      "name": "cron-schedule",
+      "version": "8.0.1",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "p4sca1",
+      "currentOwner": "GitHub Actions"
+    },
+    {
       "name": "@oxc-parser/binding-win32-arm64-msvc",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1111,7 +1111,7 @@
     },
     {
       "name": "oxc-minify",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1120,7 +1120,7 @@
     },
     {
       "name": "@oxc-minify/binding-linux-x64-gnu",
-      "version": "0.161.0",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1128,13 +1128,13 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@fortawesome/react-fontawesome",
-      "version": "3.5.0",
+      "name": "oxc-transform-react",
+      "version": "0.158.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
-      "previousOwner": "supercodepoet",
-      "currentOwner": "lordofbacon"
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
     },
     {
       "name": "@inversifyjs/reflect-metadata-utils",
@@ -1155,7 +1155,25 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "oxc-transform-react",
+      "name": "@fortawesome/react-fontawesome",
+      "version": "3.5.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "supercodepoet",
+      "currentOwner": "lordofbacon"
+    },
+    {
+      "name": "@inversifyjs/common",
+      "version": "2.0.3",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "notaphplover",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@oxc-transform-react/binding-linux-x64-gnu",
       "version": "0.158.0",
       "ecosystem": "npm",
       "score": 20,
@@ -1164,8 +1182,17 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@oxc-transform-react/binding-linux-x64-gnu",
-      "version": "0.158.0",
+      "name": "@oxc-parser/binding-win32-ia32-msvc",
+      "version": "0.162.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@oxc-parser/binding-linux-ppc64-gnu",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1182,26 +1209,8 @@
       "currentOwner": "microsoft1es"
     },
     {
-      "name": "@inversifyjs/common",
-      "version": "2.0.3",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "notaphplover",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@oxc-parser/binding-win32-ia32-msvc",
-      "version": "0.161.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@oxc-parser/binding-linux-ppc64-gnu",
-      "version": "0.161.0",
+      "name": "@oxc-parser/binding-linux-s390x-gnu",
+      "version": "0.162.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",

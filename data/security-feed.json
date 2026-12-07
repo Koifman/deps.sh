@@ -1,6 +1,66 @@
 {
-  "fetchedAt": "2026-12-07T07:39:38.505Z",
+  "fetchedAt": "2026-12-07T21:39:30.684Z",
   "entries": [
+    {
+      "title": "RUSTSEC-2026-0649: Vulnerability in serde_json",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0649.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0650: Vulnerability in serde_json",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0650.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0651: Vulnerability in pqcrypto-falcon",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0651.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0658: Vulnerability in compress-tools",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0658.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0656: Vulnerability in starship",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0656.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0652: Vulnerability in starship",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0652.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0654: Vulnerability in starship",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0654.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0655: Vulnerability in starship",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0655.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0653: Vulnerability in starship",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0653.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0657: Vulnerability in pqcrypto-mldsa",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0657.html",
+      "date": "2026-12-07T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
     {
       "title": "RUSTSEC-2026-0629: Vulnerability in wasmtime-wasi-http",
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0629.html",
@@ -58,66 +118,6 @@
     {
       "title": "RUSTSEC-2026-0641: Vulnerability in wasmtime",
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0641.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0639: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0639.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0633: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0633.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0643: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0643.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0644: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0644.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0648: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0648.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0645: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0645.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0635: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0635.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0634: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0634.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0637: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0637.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0638: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0638.html",
       "date": "2026-12-05T12:00:00+00:00",
       "ecosystem": "cargo"
     }
