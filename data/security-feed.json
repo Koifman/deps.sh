@@ -1,6 +1,76 @@
 {
-  "fetchedAt": "2026-12-07T21:39:30.684Z",
+  "fetchedAt": "2026-12-08T07:30:20.693Z",
   "entries": [
+    {
+      "title": "[whatsapp-api-js] whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+      "url": "https://github.com/advisories/GHSA-647v-fx48-f595",
+      "date": "2026-12-07T23:00:59.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[express-restify-mongoose] express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+      "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw",
+      "date": "2026-12-07T22:58:48.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[morgan] Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+      "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
+      "date": "2026-12-07T22:55:40.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[nextcloud-mcp-server] Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+      "date": "2026-12-07T22:54:21.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[llm-council-core] LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
+      "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp",
+      "date": "2026-12-07T22:40:53.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[unzipper] unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+      "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
+      "date": "2026-12-07T22:12:28.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[everos] EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+      "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
+      "date": "2026-12-07T20:17:28.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[everos] EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+      "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
+      "date": "2026-12-07T20:17:28.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+      "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
+      "date": "2026-12-07T15:34:42.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[tar] node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+      "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
+      "date": "2026-12-07T15:34:21.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
     {
       "title": "RUSTSEC-2026-0649: Vulnerability in serde_json",
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0649.html",
@@ -59,66 +129,6 @@
       "title": "RUSTSEC-2026-0657: Vulnerability in pqcrypto-mldsa",
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0657.html",
       "date": "2026-12-07T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0629: Vulnerability in wasmtime-wasi-http",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0629.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0630: Vulnerability in wasmtime-wasi-http",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0630.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0632: Vulnerability in wasmtime-wasi-http",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0632.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0631: Vulnerability in wasmtime-wasi-http",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0631.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0647: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0647.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0642: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0642.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0640: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0640.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0636: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0636.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0646: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0646.html",
-      "date": "2026-12-05T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0641: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0641.html",
-      "date": "2026-12-05T12:00:00+00:00",
       "ecosystem": "cargo"
     }
   ]
