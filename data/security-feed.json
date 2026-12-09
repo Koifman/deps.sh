@@ -1,145 +1,144 @@
 {
-  "fetchedAt": "2026-12-09T05:27:29.469Z",
+  "fetchedAt": "2026-12-09T20:29:48.651Z",
   "entries": [
     {
-      "title": "[@phala/dcap-qvl] dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
-      "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj",
-      "date": "2026-12-08T21:19:03.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
+      "title": "RUSTSEC-2026-0661: Vulnerability in aws-smithy-json",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0661.html",
+      "date": "2026-12-09T12:00:00+00:00",
+      "ecosystem": "cargo"
     },
     {
-      "title": "[frontmcp] frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
-      "url": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg",
-      "date": "2026-12-08T21:16:44.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[html-minifier-next] HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
-      "url": "https://github.com/advisories/GHSA-34rq-ghfm-r98r",
-      "date": "2026-12-08T21:16:12.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[esphome] ESPHome: XSS via malformed SSID in the captive portal",
-      "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9",
-      "date": "2026-12-08T20:34:25.000Z",
+      "title": "[django-cms] Delegated django CMS administrators can take over superuser accounts",
+      "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
+      "date": "2026-12-09T00:46:33.000Z",
       "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[django-cms] django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
-      "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2",
-      "date": "2026-12-08T20:24:32.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
-      "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2",
-      "date": "2026-12-08T20:24:32.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[pygeoapi] pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
-      "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf",
-      "date": "2026-12-08T18:35:03.000Z",
+      "title": "[django-cms] Delegated django CMS administrators can take over superuser accounts",
+      "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
+      "date": "2026-12-09T00:46:33.000Z",
       "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[@wbce-d9/directus9] d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
-      "url": "https://github.com/advisories/GHSA-776f-wxg7-434f",
-      "date": "2026-12-08T18:11:03.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] django-cms missing authorization exposes non-PageContent plugin content",
+      "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
+      "date": "2026-12-09T00:43:30.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/api] d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
-      "url": "https://github.com/advisories/GHSA-776f-wxg7-434f",
-      "date": "2026-12-08T18:11:03.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] django-cms missing authorization exposes non-PageContent plugin content",
+      "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
+      "date": "2026-12-09T00:43:30.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/directus9] d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
-      "url": "https://github.com/advisories/GHSA-636h-q6wh-5978",
-      "date": "2026-12-08T18:10:06.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] django-cms privilege escalation via global page permissions",
+      "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
+      "date": "2026-12-09T00:41:26.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/api] d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
-      "url": "https://github.com/advisories/GHSA-636h-q6wh-5978",
-      "date": "2026-12-08T18:10:06.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] django-cms privilege escalation via global page permissions",
+      "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
+      "date": "2026-12-09T00:41:26.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/directus9] d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
-      "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25",
-      "date": "2026-12-08T18:09:04.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] Django-cms page-add authorization bypass",
+      "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
+      "date": "2026-12-09T00:36:54.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[django-cms] Django-cms page-add authorization bypass",
+      "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
+      "date": "2026-12-09T00:36:54.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[django-cms] django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+      "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
+      "date": "2026-12-09T00:34:28.000Z",
+      "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[@wbce-d9/api] d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
-      "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25",
-      "date": "2026-12-08T18:09:04.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+      "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
+      "date": "2026-12-09T00:34:28.000Z",
+      "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[@wbce-d9/directus9] d9: Directus' conceal fields are searchable if read permissions enabled",
-      "url": "https://github.com/advisories/GHSA-wc4h-jrwv-c2rx",
-      "date": "2026-12-08T18:06:14.000Z",
+      "title": "[math-codegen] Remote Code Execution (RCE) via String Literal Injection into math-codegen",
+      "url": "https://github.com/advisories/GHSA-p6x5-p4xf-cc4r",
+      "date": "2026-12-09T00:07:38.000Z",
       "ecosystem": "npm",
+      "severity": "CRITICAL"
+    },
+    {
+      "title": "[django-cms] Django CMS wizard permits cross-site page creation through an unvalidated parent",
+      "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
+      "date": "2026-12-08T23:48:59.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/api] d9: Directus' conceal fields are searchable if read permissions enabled",
-      "url": "https://github.com/advisories/GHSA-wc4h-jrwv-c2rx",
-      "date": "2026-12-08T18:06:14.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] Django CMS wizard permits cross-site page creation through an unvalidated parent",
+      "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
+      "date": "2026-12-08T23:48:59.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/directus9] d9: Directus' exact version number is exposed by the OpenAPI Spec",
-      "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45",
-      "date": "2026-12-08T18:05:50.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
+      "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82",
+      "date": "2026-12-08T23:45:25.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/api] d9: Directus' exact version number is exposed by the OpenAPI Spec",
-      "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45",
-      "date": "2026-12-08T18:05:50.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
+      "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82",
+      "date": "2026-12-08T23:45:25.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/directus9] d9: Directus Has Improper Permission Handling on Deleted Fields",
-      "url": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38",
-      "date": "2026-12-08T17:54:51.000Z",
-      "ecosystem": "npm",
+      "title": "[django-cms] django CMS page creation can disclose cross-site or restricted page-type content",
+      "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g",
+      "date": "2026-12-08T23:40:03.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[django-cms] django CMS page creation can disclose cross-site or restricted page-type content",
+      "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g",
+      "date": "2026-12-08T23:40:03.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[django-cms] django-cms permission cache exposes other sites' page-tree metadata",
+      "url": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv",
+      "date": "2026-12-08T23:33:26.000Z",
+      "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/api] d9: Directus Has Improper Permission Handling on Deleted Fields",
-      "url": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38",
-      "date": "2026-12-08T17:54:51.000Z",
+      "title": "[mongodb] MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+      "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
+      "date": "2026-12-08T23:20:45.000Z",
       "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[@wbce-d9/directus9] d9: Directus incorrectly handles `_in` filter",
-      "url": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9",
-      "date": "2026-12-08T16:48:35.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
+      "severity": "CRITICAL"
     }
   ]
 }
