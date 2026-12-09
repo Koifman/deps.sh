@@ -1,135 +1,145 @@
 {
-  "fetchedAt": "2026-12-08T20:11:56.762Z",
+  "fetchedAt": "2026-12-09T05:27:29.469Z",
   "entries": [
     {
-      "title": "RUSTSEC-2026-0659: Vulnerability in serde_json",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0659.html",
-      "date": "2026-12-08T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0660: Vulnerability in datadog-opentelemetry",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0660.html",
-      "date": "2026-12-08T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "[whatsapp-api-js] whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
-      "url": "https://github.com/advisories/GHSA-647v-fx48-f595",
-      "date": "2026-12-07T23:00:59.000Z",
+      "title": "[@phala/dcap-qvl] dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
+      "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj",
+      "date": "2026-12-08T21:19:03.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[express-restify-mongoose] express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
-      "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw",
-      "date": "2026-12-07T22:58:48.000Z",
+      "title": "[frontmcp] frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+      "url": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg",
+      "date": "2026-12-08T21:16:44.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[morgan] Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
-      "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
-      "date": "2026-12-07T22:55:40.000Z",
+      "title": "[html-minifier-next] HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
+      "url": "https://github.com/advisories/GHSA-34rq-ghfm-r98r",
+      "date": "2026-12-08T21:16:12.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[esphome] ESPHome: XSS via malformed SSID in the captive portal",
+      "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9",
+      "date": "2026-12-08T20:34:25.000Z",
       "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[nextcloud-mcp-server] Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
-      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
-      "date": "2026-12-07T22:54:21.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[llm-council-core] LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
-      "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp",
-      "date": "2026-12-07T22:40:53.000Z",
+      "title": "[django-cms] django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+      "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2",
+      "date": "2026-12-08T20:24:32.000Z",
       "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[unzipper] unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
-      "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
-      "date": "2026-12-07T22:12:28.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
+      "title": "[django-cms] django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+      "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2",
+      "date": "2026-12-08T20:24:32.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
     },
     {
-      "title": "[everos] EverOS: Path traversal in the knowledge document upload via unvalidated filename",
-      "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
-      "date": "2026-12-07T20:17:28.000Z",
+      "title": "[pygeoapi] pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
+      "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf",
+      "date": "2026-12-08T18:35:03.000Z",
       "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[everos] EverOS: Path traversal in the knowledge document upload via unvalidated filename",
-      "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
-      "date": "2026-12-07T20:17:28.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
+      "title": "[@wbce-d9/directus9] d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
+      "url": "https://github.com/advisories/GHSA-776f-wxg7-434f",
+      "date": "2026-12-08T18:11:03.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     },
     {
-      "title": "[tar] node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-      "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
-      "date": "2026-12-07T15:34:42.000Z",
+      "title": "[@wbce-d9/api] d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
+      "url": "https://github.com/advisories/GHSA-776f-wxg7-434f",
+      "date": "2026-12-08T18:11:03.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[@wbce-d9/directus9] d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
+      "url": "https://github.com/advisories/GHSA-636h-q6wh-5978",
+      "date": "2026-12-08T18:10:06.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[@wbce-d9/api] d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
+      "url": "https://github.com/advisories/GHSA-636h-q6wh-5978",
+      "date": "2026-12-08T18:10:06.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[@wbce-d9/directus9] d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
+      "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25",
+      "date": "2026-12-08T18:09:04.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[tar] node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
-      "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
-      "date": "2026-12-07T15:34:21.000Z",
+      "title": "[@wbce-d9/api] d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
+      "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25",
+      "date": "2026-12-08T18:09:04.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "RUSTSEC-2026-0649: Vulnerability in serde_json",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0649.html",
-      "date": "2026-12-07T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[@wbce-d9/directus9] d9: Directus' conceal fields are searchable if read permissions enabled",
+      "url": "https://github.com/advisories/GHSA-wc4h-jrwv-c2rx",
+      "date": "2026-12-08T18:06:14.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     },
     {
-      "title": "RUSTSEC-2026-0650: Vulnerability in serde_json",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0650.html",
-      "date": "2026-12-07T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[@wbce-d9/api] d9: Directus' conceal fields are searchable if read permissions enabled",
+      "url": "https://github.com/advisories/GHSA-wc4h-jrwv-c2rx",
+      "date": "2026-12-08T18:06:14.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     },
     {
-      "title": "RUSTSEC-2026-0651: Vulnerability in pqcrypto-falcon",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0651.html",
-      "date": "2026-12-07T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[@wbce-d9/directus9] d9: Directus' exact version number is exposed by the OpenAPI Spec",
+      "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45",
+      "date": "2026-12-08T18:05:50.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     },
     {
-      "title": "RUSTSEC-2026-0658: Vulnerability in compress-tools",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0658.html",
-      "date": "2026-12-07T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[@wbce-d9/api] d9: Directus' exact version number is exposed by the OpenAPI Spec",
+      "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45",
+      "date": "2026-12-08T18:05:50.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     },
     {
-      "title": "RUSTSEC-2026-0656: Vulnerability in starship",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0656.html",
-      "date": "2026-12-07T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[@wbce-d9/directus9] d9: Directus Has Improper Permission Handling on Deleted Fields",
+      "url": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38",
+      "date": "2026-12-08T17:54:51.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     },
     {
-      "title": "RUSTSEC-2026-0652: Vulnerability in starship",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0652.html",
-      "date": "2026-12-07T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[@wbce-d9/api] d9: Directus Has Improper Permission Handling on Deleted Fields",
+      "url": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38",
+      "date": "2026-12-08T17:54:51.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     },
     {
-      "title": "RUSTSEC-2026-0654: Vulnerability in starship",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0654.html",
-      "date": "2026-12-07T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0655: Vulnerability in starship",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0655.html",
-      "date": "2026-12-07T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[@wbce-d9/directus9] d9: Directus incorrectly handles `_in` filter",
+      "url": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9",
+      "date": "2026-12-08T16:48:35.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     }
   ]
 }
