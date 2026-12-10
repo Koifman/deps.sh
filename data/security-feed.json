@@ -1,144 +1,136 @@
 {
-  "fetchedAt": "2026-12-09T20:29:48.651Z",
+  "fetchedAt": "2026-12-10T09:19:50.701Z",
   "entries": [
     {
-      "title": "RUSTSEC-2026-0661: Vulnerability in aws-smithy-json",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0661.html",
-      "date": "2026-12-09T12:00:00+00:00",
+      "title": "RUSTSEC-2026-0663: Vulnerability in gotatun",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0663.html",
+      "date": "2026-12-10T12:00:00+00:00",
       "ecosystem": "cargo"
     },
     {
-      "title": "[django-cms] Delegated django CMS administrators can take over superuser accounts",
-      "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
-      "date": "2026-12-09T00:46:33.000Z",
+      "title": "RUSTSEC-2026-0664: Vulnerability in ark-crypto-primitives",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0664.html",
+      "date": "2026-12-10T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0666: Vulnerability in lettre",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0666.html",
+      "date": "2026-12-10T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0668: Vulnerability in lettre",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0668.html",
+      "date": "2026-12-10T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0665: Vulnerability in lettre",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0665.html",
+      "date": "2026-12-10T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0667: Vulnerability in lettre",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0667.html",
+      "date": "2026-12-10T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0669: Vulnerability in lettre",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0669.html",
+      "date": "2026-12-10T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0670: Unsoundness in ordered_hash_map",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0670.html",
+      "date": "2026-12-10T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0671: Vulnerability in static-alloc",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0671.html",
+      "date": "2026-12-10T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "[@enclave-vm/core] Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
+      "url": "https://github.com/advisories/GHSA-j3v4-xfqw-7r96",
+      "date": "2026-12-09T22:53:36.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[ray] Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+      "url": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7",
+      "date": "2026-12-09T22:53:05.000Z",
       "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[django-cms] Delegated django CMS administrators can take over superuser accounts",
-      "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
-      "date": "2026-12-09T00:46:33.000Z",
-      "ecosystem": "pypi",
+      "title": "[@wbce-d9/directus9] d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver",
+      "url": "https://github.com/advisories/GHSA-3hmc-phch-vq53",
+      "date": "2026-12-09T22:46:30.000Z",
+      "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[django-cms] django-cms missing authorization exposes non-PageContent plugin content",
-      "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
-      "date": "2026-12-09T00:43:30.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] django-cms missing authorization exposes non-PageContent plugin content",
-      "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
-      "date": "2026-12-09T00:43:30.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] django-cms privilege escalation via global page permissions",
-      "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
-      "date": "2026-12-09T00:41:26.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] django-cms privilege escalation via global page permissions",
-      "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
-      "date": "2026-12-09T00:41:26.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] Django-cms page-add authorization bypass",
-      "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
-      "date": "2026-12-09T00:36:54.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] Django-cms page-add authorization bypass",
-      "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
-      "date": "2026-12-09T00:36:54.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
-      "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
-      "date": "2026-12-09T00:34:28.000Z",
-      "ecosystem": "pypi",
+      "title": "[@wbce-d9/api] d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver",
+      "url": "https://github.com/advisories/GHSA-3hmc-phch-vq53",
+      "date": "2026-12-09T22:46:30.000Z",
+      "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[django-cms] django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
-      "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
-      "date": "2026-12-09T00:34:28.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
+      "title": "[@wbce-d9/directus9] d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
+      "url": "https://github.com/advisories/GHSA-7w35-v7pm-5hfg",
+      "date": "2026-12-09T22:46:13.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     },
     {
-      "title": "[math-codegen] Remote Code Execution (RCE) via String Literal Injection into math-codegen",
-      "url": "https://github.com/advisories/GHSA-p6x5-p4xf-cc4r",
-      "date": "2026-12-09T00:07:38.000Z",
+      "title": "[@wbce-d9/api] d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
+      "url": "https://github.com/advisories/GHSA-7w35-v7pm-5hfg",
+      "date": "2026-12-09T22:46:13.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[@circleci/mcp-server-circleci] CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
+      "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447",
+      "date": "2026-12-09T22:41:44.000Z",
       "ecosystem": "npm",
       "severity": "CRITICAL"
     },
     {
-      "title": "[django-cms] Django CMS wizard permits cross-site page creation through an unvalidated parent",
-      "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
-      "date": "2026-12-08T23:48:59.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] Django CMS wizard permits cross-site page creation through an unvalidated parent",
-      "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
-      "date": "2026-12-08T23:48:59.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
-      "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82",
-      "date": "2026-12-08T23:45:25.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
-      "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82",
-      "date": "2026-12-08T23:45:25.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[django-cms] django CMS page creation can disclose cross-site or restricted page-type content",
-      "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g",
-      "date": "2026-12-08T23:40:03.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
-    },
-    {
-      "title": "[django-cms] django CMS page creation can disclose cross-site or restricted page-type content",
-      "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g",
-      "date": "2026-12-08T23:40:03.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
-    },
-    {
-      "title": "[django-cms] django-cms permission cache exposes other sites' page-tree metadata",
-      "url": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv",
-      "date": "2026-12-08T23:33:26.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[mongodb] MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
-      "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
-      "date": "2026-12-08T23:20:45.000Z",
+      "title": "[@circleci/mcp-server-circleci] CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+      "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4",
+      "date": "2026-12-09T22:41:17.000Z",
       "ecosystem": "npm",
       "severity": "CRITICAL"
+    },
+    {
+      "title": "[@circleci/mcp-server-circleci] CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
+      "url": "https://github.com/advisories/GHSA-8xjg-jpfh-5257",
+      "date": "2026-12-09T22:25:46.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[@contract-case/case-connector] ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
+      "url": "https://github.com/advisories/GHSA-q786-2x7v-hqmc",
+      "date": "2026-12-09T22:25:18.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[@wbce-d9/directus9] d9: Directus's S3 assets become unavailable after a burst of malformed transformations",
+      "url": "https://github.com/advisories/GHSA-q27g-6v5j-m8v3",
+      "date": "2026-12-09T22:23:39.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
     }
   ]
 }
