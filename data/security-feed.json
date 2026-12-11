@@ -1,6 +1,124 @@
 {
-  "fetchedAt": "2026-12-11T03:11:58.329Z",
+  "fetchedAt": "2026-12-11T20:39:45.588Z",
   "entries": [
+    {
+      "title": "[middleware-if-unless] middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+      "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4",
+      "date": "2026-12-11T17:59:36.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[@frontmcp/sdk] FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+      "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
+      "date": "2026-12-11T17:53:24.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[@frontmcp/auth] FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+      "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
+      "date": "2026-12-11T17:53:24.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "RUSTSEC-2026-0672: Vulnerability in oxml",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0672.html",
+      "date": "2026-12-11T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "[@tinyhttp/res] tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+      "url": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83",
+      "date": "2026-12-11T00:38:52.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[@tinyhttp/send] tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
+      "url": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g",
+      "date": "2026-12-11T00:37:26.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[braintrust] Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
+      "date": "2026-12-11T00:36:13.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[braintrust] Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+      "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
+      "date": "2026-12-11T00:35:52.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[bracex] Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+      "url": "https://github.com/advisories/GHSA-f5rx-pv38-28f9",
+      "date": "2026-12-11T00:33:24.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[@opena2a/aim-sdk] OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+      "url": "https://github.com/advisories/GHSA-m735-6r63-9h7q",
+      "date": "2026-12-11T00:32:20.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[holocron-sync] Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
+      "url": "https://github.com/advisories/GHSA-82ww-mx23-fmq6",
+      "date": "2026-12-11T00:31:39.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[holocron-sync] Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
+      "url": "https://github.com/advisories/GHSA-fcw5-h6vw-hqqh",
+      "date": "2026-12-11T00:31:18.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[holocron-sync] Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)",
+      "url": "https://github.com/advisories/GHSA-wwxm-35r5-c6vw",
+      "date": "2026-12-11T00:31:00.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[bracex] Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm",
+      "date": "2026-12-11T00:29:10.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[bracex] Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+      "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r",
+      "date": "2026-12-11T00:28:34.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[kanban] Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv",
+      "date": "2026-12-11T00:24:18.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[mongodb] MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+      "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
+      "date": "2026-12-10T23:11:37.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
     {
       "title": "RUSTSEC-2026-0663: Vulnerability in gotatun",
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0663.html",
@@ -18,119 +136,6 @@
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0666.html",
       "date": "2026-12-10T12:00:00+00:00",
       "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0668: Vulnerability in lettre",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0668.html",
-      "date": "2026-12-10T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0665: Vulnerability in lettre",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0665.html",
-      "date": "2026-12-10T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0667: Vulnerability in lettre",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0667.html",
-      "date": "2026-12-10T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0669: Vulnerability in lettre",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0669.html",
-      "date": "2026-12-10T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0670: Unsoundness in ordered_hash_map",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0670.html",
-      "date": "2026-12-10T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0671: Vulnerability in static-alloc",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0671.html",
-      "date": "2026-12-10T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "[hermes-agent] Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add",
-      "url": "https://github.com/advisories/GHSA-8hwc-9vw4-p6q9",
-      "date": "2026-12-10T00:06:51.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[css-what] css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
-      "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
-      "date": "2026-12-10T00:04:43.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[css-what] css-what: Deeply nested selectors overflow the parser call stack",
-      "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
-      "date": "2026-12-10T00:04:21.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[css-what] css-what: Serializing deeply nested selector ASTs exhausts the call stack",
-      "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
-      "date": "2026-12-10T00:04:05.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[open-webui] Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
-      "url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
-      "date": "2026-12-10T00:00:51.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[protobufjs] protobufjs: Unbounded recursion in Any.fromObject conversion",
-      "url": "https://github.com/advisories/GHSA-vr58-973w-rrxh",
-      "date": "2026-12-09T23:59:53.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[protobufjs] protobufjs: Unbounded recursion in Any.fromObject conversion",
-      "url": "https://github.com/advisories/GHSA-vr58-973w-rrxh",
-      "date": "2026-12-09T23:59:53.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[protobufjs] protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
-      "url": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q",
-      "date": "2026-12-09T23:59:20.000Z",
-      "ecosystem": "npm",
-      "severity": "LOW"
-    },
-    {
-      "title": "[protobufjs] protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
-      "url": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q",
-      "date": "2026-12-09T23:59:20.000Z",
-      "ecosystem": "npm",
-      "severity": "LOW"
-    },
-    {
-      "title": "[protobufjs] protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
-      "url": "https://github.com/advisories/GHSA-v773-3wx6-qc35",
-      "date": "2026-12-09T23:58:56.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[mongoose] Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
-      "url": "https://github.com/advisories/GHSA-5554-xpxf-j3jr",
-      "date": "2026-12-09T23:02:50.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
     }
   ]
 }
