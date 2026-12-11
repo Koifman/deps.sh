@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T09:19:50.701Z",
+  "fetchedAt": "2026-12-11T03:11:58.329Z",
   "entries": [
     {
       "title": "RUSTSEC-2026-0663: Vulnerability in gotatun",
@@ -56,79 +56,79 @@
       "ecosystem": "cargo"
     },
     {
-      "title": "[@enclave-vm/core] Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
-      "url": "https://github.com/advisories/GHSA-j3v4-xfqw-7r96",
-      "date": "2026-12-09T22:53:36.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[ray] Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
-      "url": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7",
-      "date": "2026-12-09T22:53:05.000Z",
+      "title": "[hermes-agent] Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add",
+      "url": "https://github.com/advisories/GHSA-8hwc-9vw4-p6q9",
+      "date": "2026-12-10T00:06:51.000Z",
       "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[@wbce-d9/directus9] d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver",
-      "url": "https://github.com/advisories/GHSA-3hmc-phch-vq53",
-      "date": "2026-12-09T22:46:30.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[@wbce-d9/api] d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver",
-      "url": "https://github.com/advisories/GHSA-3hmc-phch-vq53",
-      "date": "2026-12-09T22:46:30.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[@wbce-d9/directus9] d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
-      "url": "https://github.com/advisories/GHSA-7w35-v7pm-5hfg",
-      "date": "2026-12-09T22:46:13.000Z",
+      "title": "[css-what] css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+      "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
+      "date": "2026-12-10T00:04:43.000Z",
       "ecosystem": "npm",
       "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/api] d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
-      "url": "https://github.com/advisories/GHSA-7w35-v7pm-5hfg",
-      "date": "2026-12-09T22:46:13.000Z",
+      "title": "[css-what] css-what: Deeply nested selectors overflow the parser call stack",
+      "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
+      "date": "2026-12-10T00:04:21.000Z",
       "ecosystem": "npm",
       "severity": "MODERATE"
     },
     {
-      "title": "[@circleci/mcp-server-circleci] CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
-      "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447",
-      "date": "2026-12-09T22:41:44.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[@circleci/mcp-server-circleci] CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
-      "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4",
-      "date": "2026-12-09T22:41:17.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[@circleci/mcp-server-circleci] CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
-      "url": "https://github.com/advisories/GHSA-8xjg-jpfh-5257",
-      "date": "2026-12-09T22:25:46.000Z",
+      "title": "[css-what] css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+      "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
+      "date": "2026-12-10T00:04:05.000Z",
       "ecosystem": "npm",
       "severity": "MODERATE"
     },
     {
-      "title": "[@contract-case/case-connector] ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
-      "url": "https://github.com/advisories/GHSA-q786-2x7v-hqmc",
-      "date": "2026-12-09T22:25:18.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
+      "title": "[open-webui] Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
+      "url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
+      "date": "2026-12-10T00:00:51.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
     },
     {
-      "title": "[@wbce-d9/directus9] d9: Directus's S3 assets become unavailable after a burst of malformed transformations",
-      "url": "https://github.com/advisories/GHSA-q27g-6v5j-m8v3",
-      "date": "2026-12-09T22:23:39.000Z",
+      "title": "[protobufjs] protobufjs: Unbounded recursion in Any.fromObject conversion",
+      "url": "https://github.com/advisories/GHSA-vr58-973w-rrxh",
+      "date": "2026-12-09T23:59:53.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[protobufjs] protobufjs: Unbounded recursion in Any.fromObject conversion",
+      "url": "https://github.com/advisories/GHSA-vr58-973w-rrxh",
+      "date": "2026-12-09T23:59:53.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[protobufjs] protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
+      "url": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q",
+      "date": "2026-12-09T23:59:20.000Z",
+      "ecosystem": "npm",
+      "severity": "LOW"
+    },
+    {
+      "title": "[protobufjs] protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
+      "url": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q",
+      "date": "2026-12-09T23:59:20.000Z",
+      "ecosystem": "npm",
+      "severity": "LOW"
+    },
+    {
+      "title": "[protobufjs] protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
+      "url": "https://github.com/advisories/GHSA-v773-3wx6-qc35",
+      "date": "2026-12-09T23:58:56.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[mongoose] Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
+      "url": "https://github.com/advisories/GHSA-5554-xpxf-j3jr",
+      "date": "2026-12-09T23:02:50.000Z",
       "ecosystem": "npm",
       "severity": "MODERATE"
     }
