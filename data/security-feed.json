@@ -1,141 +1,145 @@
 {
-  "fetchedAt": "2026-12-11T20:39:45.588Z",
+  "fetchedAt": "2026-12-12T10:56:02.985Z",
   "entries": [
     {
-      "title": "[middleware-if-unless] middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
-      "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4",
-      "date": "2026-12-11T17:59:36.000Z",
+      "title": "[convex] convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+      "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
+      "date": "2026-12-12T00:40:37.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[@frontmcp/sdk] FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
-      "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
-      "date": "2026-12-11T17:53:24.000Z",
+      "title": "[convex] convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+      "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
+      "date": "2026-12-12T00:38:51.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[@frontmcp/auth] FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
-      "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
-      "date": "2026-12-11T17:53:24.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "RUSTSEC-2026-0672: Vulnerability in oxml",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0672.html",
-      "date": "2026-12-11T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "[@tinyhttp/res] tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
-      "url": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83",
-      "date": "2026-12-11T00:38:52.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[@tinyhttp/send] tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
-      "url": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g",
-      "date": "2026-12-11T00:37:26.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[braintrust] Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
-      "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
-      "date": "2026-12-11T00:36:13.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[braintrust] Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
-      "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
-      "date": "2026-12-11T00:35:52.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[bracex] Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
-      "url": "https://github.com/advisories/GHSA-f5rx-pv38-28f9",
-      "date": "2026-12-11T00:33:24.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[@opena2a/aim-sdk] OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
-      "url": "https://github.com/advisories/GHSA-m735-6r63-9h7q",
-      "date": "2026-12-11T00:32:20.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[holocron-sync] Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
-      "url": "https://github.com/advisories/GHSA-82ww-mx23-fmq6",
-      "date": "2026-12-11T00:31:39.000Z",
+      "title": "[Django] Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
+      "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
+      "date": "2026-12-12T00:31:09.000Z",
       "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[holocron-sync] Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
-      "url": "https://github.com/advisories/GHSA-fcw5-h6vw-hqqh",
-      "date": "2026-12-11T00:31:18.000Z",
+      "title": "[Django] Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
+      "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
+      "date": "2026-12-12T00:31:09.000Z",
       "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[holocron-sync] Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)",
-      "url": "https://github.com/advisories/GHSA-wwxm-35r5-c6vw",
-      "date": "2026-12-11T00:31:00.000Z",
+      "title": "[Django] Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
+      "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
+      "date": "2026-12-12T00:31:09.000Z",
       "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[bracex] Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
-      "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm",
-      "date": "2026-12-11T00:29:10.000Z",
+      "title": "[Django] Django cache poisoning via incorrect normalization of dot-segment request paths",
+      "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
+      "date": "2026-12-12T00:30:16.000Z",
       "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[bracex] Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
-      "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r",
-      "date": "2026-12-11T00:28:34.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[kanban] Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
-      "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv",
-      "date": "2026-12-11T00:24:18.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[mongodb] MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
-      "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
-      "date": "2026-12-10T23:11:37.000Z",
-      "ecosystem": "npm",
       "severity": "MODERATE"
     },
     {
-      "title": "RUSTSEC-2026-0663: Vulnerability in gotatun",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0663.html",
-      "date": "2026-12-10T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[Django] Django cache poisoning via incorrect normalization of dot-segment request paths",
+      "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
+      "date": "2026-12-12T00:30:16.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
     },
     {
-      "title": "RUSTSEC-2026-0664: Vulnerability in ark-crypto-primitives",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0664.html",
-      "date": "2026-12-10T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[Django] Django cache poisoning via incorrect normalization of dot-segment request paths",
+      "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
+      "date": "2026-12-12T00:30:16.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
     },
     {
-      "title": "RUSTSEC-2026-0666: Vulnerability in lettre",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0666.html",
-      "date": "2026-12-10T12:00:00+00:00",
-      "ecosystem": "cargo"
+      "title": "[Django] Django vulnerable to SQL injection in range and in lookups involving percent signs",
+      "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
+      "date": "2026-12-12T00:29:08.000Z",
+      "ecosystem": "pypi",
+      "severity": "CRITICAL"
+    },
+    {
+      "title": "[Django] Django vulnerable to SQL injection in range and in lookups involving percent signs",
+      "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
+      "date": "2026-12-12T00:29:08.000Z",
+      "ecosystem": "pypi",
+      "severity": "CRITICAL"
+    },
+    {
+      "title": "[Django] Django vulnerable to SQL injection in range and in lookups involving percent signs",
+      "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
+      "date": "2026-12-12T00:29:08.000Z",
+      "ecosystem": "pypi",
+      "severity": "CRITICAL"
+    },
+    {
+      "title": "[Django] Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
+      "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
+      "date": "2026-12-12T00:28:13.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
+      "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
+      "date": "2026-12-12T00:28:13.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
+      "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
+      "date": "2026-12-12T00:28:13.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
+      "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
+      "date": "2026-12-12T00:27:18.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[Django] Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
+      "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
+      "date": "2026-12-12T00:27:18.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[Django] Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
+      "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
+      "date": "2026-12-12T00:27:18.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[Django] Django admin changelist allows related model data enumeration through pk alias lookups",
+      "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
+      "date": "2026-12-12T00:26:27.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django admin changelist allows related model data enumeration through pk alias lookups",
+      "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
+      "date": "2026-12-12T00:26:27.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django admin changelist allows related model data enumeration through pk alias lookups",
+      "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
+      "date": "2026-12-12T00:26:27.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
     }
   ]
 }
