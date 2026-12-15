@@ -1,145 +1,136 @@
 {
-  "fetchedAt": "2026-12-14T07:37:19.584Z",
+  "fetchedAt": "2026-12-15T04:51:29.227Z",
   "entries": [
     {
-      "title": "[convex] convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
-      "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
-      "date": "2026-12-12T00:40:37.000Z",
+      "title": "[tedious] tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
+      "date": "2026-12-14T22:07:27.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[convex] convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-      "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
-      "date": "2026-12-12T00:38:51.000Z",
+      "title": "[tedious] Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "url": "https://github.com/advisories/GHSA-667v-p4hv-c6vx",
+      "date": "2026-12-14T22:06:51.000Z",
       "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[Django] Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
-      "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
-      "date": "2026-12-12T00:31:09.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
-      "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
-      "date": "2026-12-12T00:31:09.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB",
-      "url": "https://github.com/advisories/GHSA-hp5x-9rj6-742r",
-      "date": "2026-12-12T00:31:09.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django cache poisoning via incorrect normalization of dot-segment request paths",
-      "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
-      "date": "2026-12-12T00:30:16.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django cache poisoning via incorrect normalization of dot-segment request paths",
-      "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
-      "date": "2026-12-12T00:30:16.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django cache poisoning via incorrect normalization of dot-segment request paths",
-      "url": "https://github.com/advisories/GHSA-6v66-qxmf-99r3",
-      "date": "2026-12-12T00:30:16.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django vulnerable to SQL injection in range and in lookups involving percent signs",
-      "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
-      "date": "2026-12-12T00:29:08.000Z",
-      "ecosystem": "pypi",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[Django] Django vulnerable to SQL injection in range and in lookups involving percent signs",
-      "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
-      "date": "2026-12-12T00:29:08.000Z",
-      "ecosystem": "pypi",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[Django] Django vulnerable to SQL injection in range and in lookups involving percent signs",
-      "url": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
-      "date": "2026-12-12T00:29:08.000Z",
-      "ecosystem": "pypi",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[Django] Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
-      "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
-      "date": "2026-12-12T00:28:13.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
-      "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
-      "date": "2026-12-12T00:28:13.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django admin changelist allows staff users to enumerate model values via reverse-relation lookups",
-      "url": "https://github.com/advisories/GHSA-863v-qwvv-xg3r",
-      "date": "2026-12-12T00:28:13.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
-      "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
-      "date": "2026-12-12T00:27:18.000Z",
+      "title": "[open-webui] Open WebUI denial of service through endpoint for converting markdown",
+      "url": "https://github.com/advisories/GHSA-5v9m-57mq-qc75",
+      "date": "2026-12-14T19:46:36.000Z",
       "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[Django] Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
-      "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
-      "date": "2026-12-12T00:27:18.000Z",
-      "ecosystem": "pypi",
+      "title": "[parse-nested-form-data] parse-nested-form-data vulnerable to denial of service via large array indices",
+      "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
+      "date": "2026-12-14T18:05:23.000Z",
+      "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[Django] Django GIS RasterField allows arbitrary file creation at attacker-controlled locations",
-      "url": "https://github.com/advisories/GHSA-fh3p-824r-m74q",
-      "date": "2026-12-12T00:27:18.000Z",
-      "ecosystem": "pypi",
+      "title": "[parse-nested-form-data] Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+      "url": "https://github.com/advisories/GHSA-rxmq-gmrf-5fpx",
+      "date": "2026-12-14T18:00:28.000Z",
+      "ecosystem": "npm",
       "severity": "HIGH"
     },
     {
-      "title": "[Django] Django admin changelist allows related model data enumeration through pk alias lookups",
-      "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
-      "date": "2026-12-12T00:26:27.000Z",
+      "title": "[@convex-dev/auth] Convex Auth v1: Account takeover with phone sign-in",
+      "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+      "date": "2026-12-14T16:22:27.000Z",
+      "ecosystem": "npm",
+      "severity": "CRITICAL"
+    },
+    {
+      "title": "[@convex-dev/auth] Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+      "date": "2026-12-14T16:20:57.000Z",
+      "ecosystem": "npm",
+      "severity": "CRITICAL"
+    },
+    {
+      "title": "[convex] Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+      "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+      "date": "2026-12-14T16:18:28.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[open-webui] Open WebUI Vulnerable to Cross-Site Scripting (XSS) via Chat File Upload",
+      "url": "https://github.com/advisories/GHSA-j274-m559-cj4j",
+      "date": "2026-12-14T16:18:22.000Z",
       "ecosystem": "pypi",
       "severity": "MODERATE"
     },
     {
-      "title": "[Django] Django admin changelist allows related model data enumeration through pk alias lookups",
-      "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
-      "date": "2026-12-12T00:26:27.000Z",
-      "ecosystem": "pypi",
+      "title": "[convex] Convex CLI improperly validates local deployment backend versions",
+      "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
+      "date": "2026-12-14T16:14:00.000Z",
+      "ecosystem": "npm",
       "severity": "MODERATE"
     },
     {
-      "title": "[Django] Django admin changelist allows related model data enumeration through pk alias lookups",
-      "url": "https://github.com/advisories/GHSA-q4vj-h54x-h77f",
-      "date": "2026-12-12T00:26:27.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
+      "title": "[@convex-dev/auth] convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+      "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
+      "date": "2026-12-14T16:11:22.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "RUSTSEC-2026-0673: Vulnerability in slack-morphism",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0673.html",
+      "date": "2026-12-14T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0677: bsr58 contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0677.html",
+      "date": "2026-12-14T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0678: hesk contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0678.html",
+      "date": "2026-12-14T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0674: Vulnerability in uu_split",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0674.html",
+      "date": "2026-12-14T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0679: basek contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0679.html",
+      "date": "2026-12-14T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0680: pathfold contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0680.html",
+      "date": "2026-12-14T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0676: Vulnerability in s2n-quic",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0676.html",
+      "date": "2026-12-14T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0681: toxid contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0681.html",
+      "date": "2026-12-14T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0675: Vulnerability in ecdsa",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
+      "date": "2026-12-14T12:00:00+00:00",
+      "ecosystem": "cargo"
     }
   ]
 }
