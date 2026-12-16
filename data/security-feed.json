@@ -1,6 +1,81 @@
 {
-  "fetchedAt": "2026-12-15T04:51:29.227Z",
+  "fetchedAt": "2026-12-16T00:59:12.556Z",
   "entries": [
+    {
+      "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+      "date": "2026-12-15T21:17:04.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+      "date": "2026-12-15T21:17:04.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+      "date": "2026-12-15T21:17:04.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[coder.coder-remote] Coder VS Code extension allowed workspace settings to trigger command execution",
+      "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
+      "date": "2026-12-15T21:12:39.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[bootbox] Bootbox.js Cross Site Scripting vulnerability",
+      "url": "https://github.com/advisories/GHSA-m4ch-4m5f-2gp6",
+      "date": "2026-12-15T19:23:42.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[vue-i18n] Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
+      "url": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w",
+      "date": "2026-12-15T19:06:58.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[hermes-agent] hermes-agent path traversal in `skill_view` can disclose files outside the skills directory",
+      "url": "https://github.com/advisories/GHSA-xq87-v97r-jw5g",
+      "date": "2026-12-15T16:54:11.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[network-ai] Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+      "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
+      "date": "2026-12-15T16:31:41.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[network-ai] network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+      "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
+      "date": "2026-12-15T16:30:37.000Z",
+      "ecosystem": "npm",
+      "severity": "HIGH"
+    },
+    {
+      "title": "RUSTSEC-2026-0682: Vulnerability in fips204",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0682.html",
+      "date": "2026-12-15T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0675: Vulnerability in ecdsa",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
+      "date": "2026-12-15T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
     {
       "title": "[tedious] tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
       "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
@@ -63,74 +138,6 @@
       "date": "2026-12-14T16:18:22.000Z",
       "ecosystem": "pypi",
       "severity": "MODERATE"
-    },
-    {
-      "title": "[convex] Convex CLI improperly validates local deployment backend versions",
-      "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
-      "date": "2026-12-14T16:14:00.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[@convex-dev/auth] convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
-      "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
-      "date": "2026-12-14T16:11:22.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "RUSTSEC-2026-0673: Vulnerability in slack-morphism",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0673.html",
-      "date": "2026-12-14T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0677: bsr58 contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0677.html",
-      "date": "2026-12-14T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0678: hesk contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0678.html",
-      "date": "2026-12-14T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0674: Vulnerability in uu_split",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0674.html",
-      "date": "2026-12-14T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0679: basek contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0679.html",
-      "date": "2026-12-14T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0680: pathfold contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0680.html",
-      "date": "2026-12-14T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0676: Vulnerability in s2n-quic",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0676.html",
-      "date": "2026-12-14T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0681: toxid contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0681.html",
-      "date": "2026-12-14T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0675: Vulnerability in ecdsa",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
-      "date": "2026-12-14T12:00:00+00:00",
-      "ecosystem": "cargo"
     }
   ]
 }
