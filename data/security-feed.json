@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-16T21:37:14.811Z",
+  "fetchedAt": "2026-12-17T02:09:03.969Z",
   "entries": [
+    {
+      "title": "[monailabel] MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+      "date": "2026-12-16T22:15:54.000Z",
+      "ecosystem": "pypi",
+      "severity": "CRITICAL"
+    },
     {
       "title": "[hfs] Rejetto HFS: Predictable session signing enables remote code execution",
       "url": "https://github.com/advisories/GHSA-xxrm-3f86-v97j",
@@ -65,6 +72,24 @@
       "severity": "CRITICAL"
     },
     {
+      "title": "RUSTSEC-2026-0683: crate-seal contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0683.html",
+      "date": "2026-12-16T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0685: Unsoundness in i_triangle",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0685.html",
+      "date": "2026-12-16T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0684: warm-cache contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0684.html",
+      "date": "2026-12-16T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
       "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
       "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
       "date": "2026-12-15T21:17:04.000Z",
@@ -112,32 +137,6 @@
       "date": "2026-12-15T16:54:11.000Z",
       "ecosystem": "pypi",
       "severity": "LOW"
-    },
-    {
-      "title": "[network-ai] Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
-      "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
-      "date": "2026-12-15T16:31:41.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[network-ai] network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-      "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
-      "date": "2026-12-15T16:30:37.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "RUSTSEC-2026-0682: Vulnerability in fips204",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0682.html",
-      "date": "2026-12-15T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0675: Vulnerability in ecdsa",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
-      "date": "2026-12-15T12:00:00+00:00",
-      "ecosystem": "cargo"
     }
   ]
 }
