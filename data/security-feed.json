@@ -1,6 +1,36 @@
 {
-  "fetchedAt": "2026-12-17T09:31:44.157Z",
+  "fetchedAt": "2026-12-17T16:24:06.914Z",
   "entries": [
+    {
+      "title": "RUSTSEC-2026-0688: numkeys-types contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0688.html",
+      "date": "2026-12-17T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0686: numkeys-client contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0686.html",
+      "date": "2026-12-17T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0689: numkeys contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0689.html",
+      "date": "2026-12-17T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0690: numkeys-core contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0690.html",
+      "date": "2026-12-17T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0687: numkeys-crypto contained malicious code",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0687.html",
+      "date": "2026-12-17T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
     {
       "title": "[monailabel] MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
       "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
@@ -78,23 +108,16 @@
       "ecosystem": "cargo"
     },
     {
-      "title": "RUSTSEC-2026-0685: Unsoundness in i_triangle",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0685.html",
-      "date": "2026-12-16T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
       "title": "RUSTSEC-2026-0684: warm-cache contained malicious code",
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0684.html",
       "date": "2026-12-16T12:00:00+00:00",
       "ecosystem": "cargo"
     },
     {
-      "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
-      "date": "2026-12-15T21:17:04.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
+      "title": "RUSTSEC-2026-0685: Unsoundness in i_triangle",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0685.html",
+      "date": "2026-12-16T12:00:00+00:00",
+      "ecosystem": "cargo"
     },
     {
       "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
@@ -109,34 +132,6 @@
       "date": "2026-12-15T21:17:04.000Z",
       "ecosystem": "npm",
       "severity": "MODERATE"
-    },
-    {
-      "title": "[coder.coder-remote] Coder VS Code extension allowed workspace settings to trigger command execution",
-      "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
-      "date": "2026-12-15T21:12:39.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[bootbox] Bootbox.js Cross Site Scripting vulnerability",
-      "url": "https://github.com/advisories/GHSA-m4ch-4m5f-2gp6",
-      "date": "2026-12-15T19:23:42.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[vue-i18n] Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
-      "url": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w",
-      "date": "2026-12-15T19:06:58.000Z",
-      "ecosystem": "npm",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[hermes-agent] hermes-agent path traversal in `skill_view` can disclose files outside the skills directory",
-      "url": "https://github.com/advisories/GHSA-xq87-v97r-jw5g",
-      "date": "2026-12-15T16:54:11.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
     }
   ]
 }
