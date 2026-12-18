@@ -1,15 +1,37 @@
 {
-  "fetchedAt": "2026-12-18T19:37:38.862Z",
+  "fetchedAt": "2026-12-18T23:29:29.327Z",
   "entries": [
+    {
+      "title": "[node] Node.js: V8's JSON parser has a use-after-free",
+      "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+      "date": "2026-12-18T19:42:53.000Z",
+      "ecosystem": "npm",
+      "severity": "CRITICAL"
+    },
+    {
+      "title": "[pretalx] pretalx: Stored Cross-Site Scripting in Organiser Backend",
+      "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
+      "date": "2026-12-18T17:39:48.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[nocobase] NocoBase serverRequest wrapper allows server-side request forgery",
+      "url": "https://github.com/advisories/GHSA-mcxg-3vgg-9774",
+      "date": "2026-12-18T17:29:33.000Z",
+      "ecosystem": "npm",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[mlflow] MLflow: CreateModelVersion source validation does not check READ permission on referenced run_id",
+      "url": "https://github.com/advisories/GHSA-gqch-g4w5-7qcw",
+      "date": "2026-12-18T16:48:07.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
     {
       "title": "RUSTSEC-2026-0693: Vulnerability in wasmtime",
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0693.html",
-      "date": "2026-12-18T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0691: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0691.html",
       "date": "2026-12-18T12:00:00+00:00",
       "ecosystem": "cargo"
     },
@@ -20,6 +42,12 @@
       "ecosystem": "cargo"
     },
     {
+      "title": "RUSTSEC-2026-0691: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0691.html",
+      "date": "2026-12-18T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
       "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
       "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
       "date": "2026-12-17T20:52:57.000Z",
@@ -107,34 +135,6 @@
       "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
       "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
       "date": "2026-12-17T20:45:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
-      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
-      "date": "2026-12-17T20:45:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
-      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
-      "date": "2026-12-17T20:45:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
-      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
-      "date": "2026-12-17T19:49:03.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
-      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
-      "date": "2026-12-17T19:49:03.000Z",
       "ecosystem": "pypi",
       "severity": "MODERATE"
     }
