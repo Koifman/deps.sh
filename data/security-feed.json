@@ -1,143 +1,142 @@
 {
-  "fetchedAt": "2026-12-18T07:57:53.739Z",
+  "fetchedAt": "2026-12-18T14:54:09.457Z",
   "entries": [
     {
-      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
-      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
-      "date": "2026-12-17T20:52:57.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
-      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
-      "date": "2026-12-17T20:52:57.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
-      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
-      "date": "2026-12-17T20:52:57.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
-      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
-      "date": "2026-12-17T20:50:11.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
-    },
-    {
-      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
-      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
-      "date": "2026-12-17T20:50:11.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
-    },
-    {
-      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
-      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
-      "date": "2026-12-17T20:50:11.000Z",
-      "ecosystem": "pypi",
-      "severity": "LOW"
-    },
-    {
-      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
-      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
-      "date": "2026-12-17T20:49:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
-      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
-      "date": "2026-12-17T20:49:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
-      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
-      "date": "2026-12-17T20:49:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
-      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
-      "date": "2026-12-17T20:46:39.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
-      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
-      "date": "2026-12-17T20:46:39.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
-      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
-      "date": "2026-12-17T20:46:39.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
-      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
-      "date": "2026-12-17T20:45:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
-      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
-      "date": "2026-12-17T20:45:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
-      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
-      "date": "2026-12-17T20:45:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
-      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
-      "date": "2026-12-17T19:49:03.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
-      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
-      "date": "2026-12-17T19:49:03.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
-      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
-      "date": "2026-12-17T19:49:03.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "RUSTSEC-2026-0688: numkeys-types contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0688.html",
-      "date": "2026-12-17T12:00:00+00:00",
+      "title": "RUSTSEC-2026-0693: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0693.html",
+      "date": "2026-12-18T12:00:00+00:00",
       "ecosystem": "cargo"
     },
     {
-      "title": "RUSTSEC-2026-0686: numkeys-client contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0686.html",
-      "date": "2026-12-17T12:00:00+00:00",
+      "title": "RUSTSEC-2026-0691: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0691.html",
+      "date": "2026-12-18T12:00:00+00:00",
       "ecosystem": "cargo"
+    },
+    {
+      "title": "RUSTSEC-2026-0692: Vulnerability in wasmtime",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0692.html",
+      "date": "2026-12-18T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
+      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
+      "date": "2026-12-17T20:52:57.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
+      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
+      "date": "2026-12-17T20:52:57.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
+      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
+      "date": "2026-12-17T20:52:57.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
+      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
+      "date": "2026-12-17T20:50:11.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
+      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
+      "date": "2026-12-17T20:50:11.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
+      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
+      "date": "2026-12-17T20:50:11.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
+      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
+      "date": "2026-12-17T20:49:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
+      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
+      "date": "2026-12-17T20:49:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
+      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
+      "date": "2026-12-17T20:49:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
+      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
+      "date": "2026-12-17T20:46:39.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
+      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
+      "date": "2026-12-17T20:46:39.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
+      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
+      "date": "2026-12-17T20:46:39.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
+      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
+      "date": "2026-12-17T20:45:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
+      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
+      "date": "2026-12-17T20:45:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
+      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
+      "date": "2026-12-17T20:45:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
+      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
+      "date": "2026-12-17T19:49:03.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
+      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
+      "date": "2026-12-17T19:49:03.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
     }
   ]
 }
