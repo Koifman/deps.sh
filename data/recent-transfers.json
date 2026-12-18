@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-17T21:05:58.214Z",
+  "scannedAt": "2026-12-18T01:22:38.235Z",
   "count": 139,
   "packages": [
     {
@@ -220,7 +220,7 @@
     },
     {
       "name": "fallow",
-      "version": "3.58.0",
+      "version": "3.59.0",
       "ecosystem": "npm",
       "score": 32,
       "level": "MODERATE",
@@ -282,6 +282,15 @@
       "currentOwner": "GitHub Actions"
     },
     {
+      "name": "typescript",
+      "version": "7.1.2",
+      "ecosystem": "npm",
+      "score": 28,
+      "level": "MODERATE",
+      "previousOwner": "typescript",
+      "currentOwner": "microsoft1es"
+    },
+    {
       "name": "eslint",
       "version": "10.17.0",
       "ecosystem": "npm",
@@ -334,15 +343,6 @@
       "level": "MODERATE",
       "previousOwner": "jonathantneal",
       "currentOwner": "romainmenke"
-    },
-    {
-      "name": "typescript",
-      "version": "7.0.2",
-      "ecosystem": "npm",
-      "score": 25,
-      "level": "MODERATE",
-      "previousOwner": "typescript",
-      "currentOwner": "microsoft1es"
     },
     {
       "name": "@typescript-eslint/typescript-estree",
@@ -1084,7 +1084,7 @@
     },
     {
       "name": "gradle-to-js",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
@@ -1146,15 +1146,6 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@typescript/typescript-win32-x64",
-      "version": "7.1.2",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "typescript-deploys",
-      "currentOwner": "microsoft1es"
-    },
-    {
       "name": "@oxc-parser/binding-android-arm64",
       "version": "0.163.0",
       "ecosystem": "npm",
@@ -1162,6 +1153,15 @@
       "level": "LOW",
       "previousOwner": "boshen",
       "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@typescript/typescript-win32-x64",
+      "version": "7.1.2",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "typescript-deploys",
+      "currentOwner": "microsoft1es"
     },
     {
       "name": "@lottiefiles/dotlottie-web",
@@ -1200,6 +1200,15 @@
       "currentOwner": "GitHub Actions"
     },
     {
+      "name": "@oxc-parser/binding-linux-riscv64-musl",
+      "version": "0.163.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
       "name": "@oxc-parser/binding-linux-arm-musleabihf",
       "version": "0.163.0",
       "ecosystem": "npm",
@@ -1210,15 +1219,6 @@
     },
     {
       "name": "@oxc-parser/binding-linux-s390x-gnu",
-      "version": "0.163.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "boshen",
-      "currentOwner": "GitHub Actions"
-    },
-    {
-      "name": "@oxc-parser/binding-linux-riscv64-musl",
       "version": "0.163.0",
       "ecosystem": "npm",
       "score": 20,

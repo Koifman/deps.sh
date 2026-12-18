@@ -1,6 +1,132 @@
 {
-  "fetchedAt": "2026-12-17T21:02:44.813Z",
+  "fetchedAt": "2026-12-18T01:19:23.424Z",
   "entries": [
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
+      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
+      "date": "2026-12-17T20:52:57.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
+      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
+      "date": "2026-12-17T20:52:57.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
+      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
+      "date": "2026-12-17T20:52:57.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
+      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
+      "date": "2026-12-17T20:50:11.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
+      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
+      "date": "2026-12-17T20:50:11.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
+      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
+      "date": "2026-12-17T20:50:11.000Z",
+      "ecosystem": "pypi",
+      "severity": "LOW"
+    },
+    {
+      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
+      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
+      "date": "2026-12-17T20:49:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
+      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
+      "date": "2026-12-17T20:49:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
+      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
+      "date": "2026-12-17T20:49:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
+      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
+      "date": "2026-12-17T20:46:39.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
+      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
+      "date": "2026-12-17T20:46:39.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
+      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
+      "date": "2026-12-17T20:46:39.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
+      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
+      "date": "2026-12-17T20:45:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
+      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
+      "date": "2026-12-17T20:45:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
+      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
+      "date": "2026-12-17T20:45:04.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
+      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
+      "date": "2026-12-17T19:49:03.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
+      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
+      "date": "2026-12-17T19:49:03.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
+    {
+      "title": "[Django] Django is vulnerable to denial of service via memory exhaustion in get_supported_language_variant()",
+      "url": "https://github.com/advisories/GHSA-mxcg-2f2x-4q92",
+      "date": "2026-12-17T19:49:03.000Z",
+      "ecosystem": "pypi",
+      "severity": "MODERATE"
+    },
     {
       "title": "RUSTSEC-2026-0688: numkeys-types contained malicious code",
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0688.html",
@@ -12,126 +138,6 @@
       "url": "https://rustsec.org/advisories/RUSTSEC-2026-0686.html",
       "date": "2026-12-17T12:00:00+00:00",
       "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0689: numkeys contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0689.html",
-      "date": "2026-12-17T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0690: numkeys-core contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0690.html",
-      "date": "2026-12-17T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0687: numkeys-crypto contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0687.html",
-      "date": "2026-12-17T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "[monailabel] MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
-      "date": "2026-12-16T22:15:54.000Z",
-      "ecosystem": "pypi",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[hfs] Rejetto HFS: Predictable session signing enables remote code execution",
-      "url": "https://github.com/advisories/GHSA-xxrm-3f86-v97j",
-      "date": "2026-12-16T19:29:09.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[vllm] vllm: Oversized images can exhaust server memory and disrupt service",
-      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
-      "date": "2026-12-16T18:30:51.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "[vllm] vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
-      "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
-      "date": "2026-12-16T18:29:20.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[vite-plus] Vite: Network-exposed development server permits remote code execution",
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-      "date": "2026-12-16T17:26:42.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[vite] Vite: Network-exposed development server permits remote code execution",
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-      "date": "2026-12-16T17:26:42.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[vite] Vite: Network-exposed development server permits remote code execution",
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-      "date": "2026-12-16T17:26:42.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[vite] Vite: Network-exposed development server permits remote code execution",
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-      "date": "2026-12-16T17:26:42.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[vite] Vite: Network-exposed development server permits remote code execution",
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-      "date": "2026-12-16T17:26:42.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "[vite] Vite: Network-exposed development server permits remote code execution",
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-      "date": "2026-12-16T17:26:42.000Z",
-      "ecosystem": "npm",
-      "severity": "CRITICAL"
-    },
-    {
-      "title": "RUSTSEC-2026-0683: crate-seal contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0683.html",
-      "date": "2026-12-16T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0684: warm-cache contained malicious code",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0684.html",
-      "date": "2026-12-16T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0685: Unsoundness in i_triangle",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0685.html",
-      "date": "2026-12-16T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
-      "date": "2026-12-15T21:17:04.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[semver] node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
-      "date": "2026-12-15T21:17:04.000Z",
-      "ecosystem": "npm",
-      "severity": "MODERATE"
     }
   ]
 }
