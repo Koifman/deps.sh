@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-18T14:57:10.335Z",
+  "scannedAt": "2026-12-18T19:40:48.097Z",
   "count": 137,
   "packages": [
     {
@@ -427,7 +427,7 @@
     },
     {
       "name": "@assistant-ui/react",
-      "version": "0.15.41",
+      "version": "0.15.42",
       "ecosystem": "npm",
       "score": 25,
       "level": "MODERATE",
@@ -454,7 +454,7 @@
     },
     {
       "name": "@babel/parser",
-      "version": "8.1.8",
+      "version": "8.1.9",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -534,8 +534,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@inquirer/search",
-      "version": "6.0.1",
+      "name": "@inquirer/expand",
+      "version": "7.0.1",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -543,8 +543,8 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@inquirer/expand",
-      "version": "7.0.1",
+      "name": "@inquirer/search",
+      "version": "6.0.1",
       "ecosystem": "npm",
       "score": 22,
       "level": "MODERATE",
@@ -831,15 +831,6 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@typescript/typescript-linux-x64",
-      "version": "7.1.2",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "typescript-deploys",
-      "currentOwner": "microsoft1es"
-    },
-    {
       "name": "regenerate",
       "version": "1.5.0",
       "ecosystem": "npm",
@@ -847,6 +838,15 @@
       "level": "LOW",
       "previousOwner": "mathias",
       "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@typescript/typescript-linux-x64",
+      "version": "7.1.2",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "typescript-deploys",
+      "currentOwner": "microsoft1es"
     },
     {
       "name": "@oxlint/binding-linux-x64-gnu",
@@ -1092,15 +1092,6 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@fortawesome/react-fontawesome",
-      "version": "3.5.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "supercodepoet",
-      "currentOwner": "lordofbacon"
-    },
-    {
       "name": "@oxlint/binding-linux-arm64-musl",
       "version": "1.98.0",
       "ecosystem": "npm",
@@ -1108,6 +1099,15 @@
       "level": "LOW",
       "previousOwner": "boshen",
       "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@fortawesome/react-fontawesome",
+      "version": "3.5.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "supercodepoet",
+      "currentOwner": "lordofbacon"
     },
     {
       "name": "oxc-transform-react",
@@ -1200,21 +1200,21 @@
       "currentOwner": "GitHub Actions"
     },
     {
-      "name": "@lottiefiles/dotlottie-web",
-      "version": "0.84.0",
-      "ecosystem": "npm",
-      "score": 20,
-      "level": "LOW",
-      "previousOwner": "jawish",
-      "currentOwner": "GitHub Actions"
-    },
-    {
       "name": "@oxc-parser/binding-linux-riscv64-musl",
       "version": "0.163.0",
       "ecosystem": "npm",
       "score": 20,
       "level": "LOW",
       "previousOwner": "boshen",
+      "currentOwner": "GitHub Actions"
+    },
+    {
+      "name": "@lottiefiles/dotlottie-web",
+      "version": "0.84.0",
+      "ecosystem": "npm",
+      "score": 20,
+      "level": "LOW",
+      "previousOwner": "jawish",
       "currentOwner": "GitHub Actions"
     },
     {
