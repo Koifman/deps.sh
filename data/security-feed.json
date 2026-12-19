@@ -1,142 +1,145 @@
 {
-  "fetchedAt": "2026-12-18T23:29:29.327Z",
+  "fetchedAt": "2026-12-19T04:48:53.965Z",
   "entries": [
     {
-      "title": "[node] Node.js: V8's JSON parser has a use-after-free",
-      "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
-      "date": "2026-12-18T19:42:53.000Z",
-      "ecosystem": "npm",
+      "title": "[praisonai] PraisonAI DiscordApproval accepts unrelated channel messages as dangerous-tool approvals",
+      "url": "https://github.com/advisories/GHSA-8579-rgg5-ph2m",
+      "date": "2026-12-19T01:23:12.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI Dynamic Context history and terminal tools read files outside configured storage via path traversal",
+      "url": "https://github.com/advisories/GHSA-22cj-m4wf-fv2c",
+      "date": "2026-12-19T01:22:26.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonaiagents] PraisonAI ToolsMCPServer legacy SSE transport accepts attacker Host/Origin and exposes registered tools",
+      "url": "https://github.com/advisories/GHSA-vmf9-xx9w-86wx",
+      "date": "2026-12-19T01:21:51.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI ToolsMCPServer legacy SSE transport accepts attacker Host/Origin and exposes registered tools",
+      "url": "https://github.com/advisories/GHSA-vmf9-xx9w-86wx",
+      "date": "2026-12-19T01:21:51.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI recipe serve Typer command bypasses the non-localhost authentication guard",
+      "url": "https://github.com/advisories/GHSA-5qw8-f2g9-ff29",
+      "date": "2026-12-19T01:20:40.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI Slack app_mention bypasses configured user/channel authorization",
+      "url": "https://github.com/advisories/GHSA-qvpf-j64c-jmhr",
+      "date": "2026-12-19T01:19:27.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI dynamic-context artifact tools read arbitrary host files outside artifact storage",
+      "url": "https://github.com/advisories/GHSA-j7qx-p75m-wp7g",
+      "date": "2026-12-19T01:18:46.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI: HTTPApproval dashboard renders tool arguments as raw HTML, allowing approval-page XSS to approve dangerous tools",
+      "url": "https://github.com/advisories/GHSA-63v4-w882-g4x2",
+      "date": "2026-12-19T01:14:49.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI recipe.run_stream skips dangerous-tool policy enforcement",
+      "url": "https://github.com/advisories/GHSA-v847-hxxw-3pxg",
+      "date": "2026-12-19T01:14:08.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI: Compute-bridged file tools allow shell command injection",
+      "url": "https://github.com/advisories/GHSA-w6h2-fr4q-xvxv",
+      "date": "2026-12-19T01:13:26.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI: Jobs webhook SSRF protection bypass via DNS rebinding",
+      "url": "https://github.com/advisories/GHSA-rjvw-7vvw-549v",
+      "date": "2026-12-19T01:11:05.000Z",
+      "ecosystem": "pypi",
+      "severity": "HIGH"
+    },
+    {
+      "title": "[praisonai] PraisonAI: AgentOS remains unauthenticated after incomplete fix version and allows remote agent invocation",
+      "url": "https://github.com/advisories/GHSA-892r-p3jq-jp24",
+      "date": "2026-12-19T01:08:04.000Z",
+      "ecosystem": "pypi",
       "severity": "CRITICAL"
     },
     {
-      "title": "[pretalx] pretalx: Stored Cross-Site Scripting in Organiser Backend",
-      "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
-      "date": "2026-12-18T17:39:48.000Z",
+      "title": "[praisonai] PraisonAI GitHub template cache path traversal allows outside-cache file write and directory deletion",
+      "url": "https://github.com/advisories/GHSA-f44v-7qgw-9gh9",
+      "date": "2026-12-19T01:05:03.000Z",
       "ecosystem": "pypi",
       "severity": "HIGH"
     },
     {
-      "title": "[nocobase] NocoBase serverRequest wrapper allows server-side request forgery",
-      "url": "https://github.com/advisories/GHSA-mcxg-3vgg-9774",
-      "date": "2026-12-18T17:29:33.000Z",
+      "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "date": "2026-12-18T23:21:14.000Z",
       "ecosystem": "npm",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[mlflow] MLflow: CreateModelVersion source validation does not check READ permission on referenced run_id",
-      "url": "https://github.com/advisories/GHSA-gqch-g4w5-7qcw",
-      "date": "2026-12-18T16:48:07.000Z",
-      "ecosystem": "pypi",
-      "severity": "HIGH"
-    },
-    {
-      "title": "RUSTSEC-2026-0693: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0693.html",
-      "date": "2026-12-18T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0692: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0692.html",
-      "date": "2026-12-18T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "RUSTSEC-2026-0691: Vulnerability in wasmtime",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0691.html",
-      "date": "2026-12-18T12:00:00+00:00",
-      "ecosystem": "cargo"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
-      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
-      "date": "2026-12-17T20:52:57.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
-      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
-      "date": "2026-12-17T20:52:57.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery and local file reads via SpatialReference string input",
-      "url": "https://github.com/advisories/GHSA-c37w-4pqp-2hm7",
-      "date": "2026-12-17T20:52:57.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
-      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
-      "date": "2026-12-17T20:50:11.000Z",
-      "ecosystem": "pypi",
       "severity": "LOW"
     },
     {
-      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
-      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
-      "date": "2026-12-17T20:50:11.000Z",
-      "ecosystem": "pypi",
+      "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "date": "2026-12-18T23:21:14.000Z",
+      "ecosystem": "npm",
       "severity": "LOW"
     },
     {
-      "title": "[Django] Django cache middleware may expose private data due to identical cache keys for empty and missing Vary headers",
-      "url": "https://github.com/advisories/GHSA-rpcg-ffqj-qpjw",
-      "date": "2026-12-17T20:50:11.000Z",
-      "ecosystem": "pypi",
+      "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "date": "2026-12-18T23:21:14.000Z",
+      "ecosystem": "npm",
       "severity": "LOW"
     },
     {
-      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
-      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
-      "date": "2026-12-17T20:49:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
+      "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "date": "2026-12-18T23:21:14.000Z",
+      "ecosystem": "npm",
+      "severity": "LOW"
     },
     {
-      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
-      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
-      "date": "2026-12-17T20:49:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
+      "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "date": "2026-12-18T23:21:14.000Z",
+      "ecosystem": "npm",
+      "severity": "LOW"
     },
     {
-      "title": "[Django] Django model formsets with editable primary keys allow forged deletion of objects outside the limiting queryset",
-      "url": "https://github.com/advisories/GHSA-x869-hccf-fv7r",
-      "date": "2026-12-17T20:49:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
+      "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "date": "2026-12-18T23:21:14.000Z",
+      "ecosystem": "npm",
+      "severity": "LOW"
     },
     {
-      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
-      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
-      "date": "2026-12-17T20:46:39.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
-      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
-      "date": "2026-12-17T20:46:39.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to server-side request forgery via bytes values in GeoDjango spatial lookups",
-      "url": "https://github.com/advisories/GHSA-7cqx-w4gp-37v7",
-      "date": "2026-12-17T20:46:39.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
-    },
-    {
-      "title": "[Django] Django is vulnerable to denial of service via quadratic-time parsing in parse_header_parameters()",
-      "url": "https://github.com/advisories/GHSA-76g2-x83x-73r7",
-      "date": "2026-12-17T20:45:04.000Z",
-      "ecosystem": "pypi",
-      "severity": "MODERATE"
+      "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "date": "2026-12-18T23:21:14.000Z",
+      "ecosystem": "npm",
+      "severity": "LOW"
     }
   ]
 }
