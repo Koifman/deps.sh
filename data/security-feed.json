@@ -1,6 +1,12 @@
 {
-  "fetchedAt": "2026-12-19T10:35:00.686Z",
+  "fetchedAt": "2026-12-19T15:46:08.987Z",
   "entries": [
+    {
+      "title": "RUSTSEC-2026-0694: Vulnerability in ws_stream_tungstenite",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0694.html",
+      "date": "2026-12-19T12:00:00+00:00",
+      "ecosystem": "cargo"
+    },
     {
       "title": "[praisonai] PraisonAI DiscordApproval accepts unrelated channel messages as dangerous-tool approvals",
       "url": "https://github.com/advisories/GHSA-8579-rgg5-ph2m",
@@ -91,13 +97,6 @@
       "date": "2026-12-19T01:05:03.000Z",
       "ecosystem": "pypi",
       "severity": "HIGH"
-    },
-    {
-      "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
-      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
-      "date": "2026-12-18T23:21:14.000Z",
-      "ecosystem": "npm",
-      "severity": "LOW"
     },
     {
       "title": "[@vaadin/icon] Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
